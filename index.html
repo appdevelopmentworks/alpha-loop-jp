@@ -31,7 +31,7 @@
 <body>
   <header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">α</span><div>Alpha Loop <b>JP</b><small>日本株 · 日次候補と翌日検証</small></div></div><span class="readonly">閲覧専用</span></header>
   <main>
-    <p class="muted">2026年12月8日から新基準：スタンダード・グロース、取得時に時価総額600億円以下と確認できた銘柄。旧基準の期間と分けて集計します。条件の予測性能は検証中です。</p>
+    <p class="muted">新条件はスタンダード・グロース、時価総額600億円以下、当日終値1,200円以下。条件版ごとに集計し、価格上限のなかった旧条件と分けて表示します。条件の予測性能は検証中です。</p>
     <section class="heading"><div><p class="eyebrow">DAILY OBSERVATORY</p><h1>候補から、結果まで。</h1><p class="sub">毎日の候補と翌営業日の値動きを、同じ基準で振り返ります。</p></div><div class="update"><span>最終データ更新</span><strong id="updated">—</strong></div></section>
     <div id="notice" class="notice" role="status">保存データを読み込んでいます…</div>
     <section class="latest panel" aria-labelledby="latest-heading"><div><p class="eyebrow">LATEST CANDIDATES</p><h2 id="latest-heading">最新の候補</h2><p id="latest-description">—</p></div><div class="latest-number"><strong id="latest-count">—</strong><span>銘柄</span></div><div class="latest-result"><span id="latest-status">—</span><button id="latest-csv" disabled>候補CSVを保存 ↓</button></div></section>
@@ -43,6 +43,11 @@
       <article class="metric"><span>不的中</span><strong id="miss-total">—</strong><small>指定の上昇率に届かなかった候補</small></article>
       <article class="metric decline"><span>不的中のうち終値下落</span><strong id="negative-total">—</strong><small id="negative-note">最大下落 — / 終値不明 —</small></article>
       <article class="metric"><span>未評価・不明</span><strong id="unknown-total">—</strong><small>不的中には含めません</small></article>
+    </section>
+    <section class="panel" aria-labelledby="price-band-heading">
+      <div class="section-title"><h2 id="price-band-heading">価格帯別の成績</h2></div>
+      <p class="muted">選択中の期間・条件版で比較します。価格帯は候補日の保存終値で固定し、翌日の値上がりや株式分割で移し替えません。候補ゼロ・評価待ちの的中率は「—」です。</p>
+      <div class="table-scroll"><table><thead><tr><th>候補日の株価</th><th>候補延べ数</th><th>的中 / 評価済み</th><th>不的中</th><th>未評価・不明</th><th>的中率</th></tr></thead><tbody id="price-bands"></tbody></table></div>
     </section>
     <section class="charts"><article class="panel chart-panel"><div class="section-title"><div><p class="eyebrow">DAILY OUTCOMES</p><h2>日別の候補と結果</h2></div><div class="legend"><span class="hit">的中</span><span class="decline">不的中・終値下落</span><span class="miss">その他の不的中</span><span class="unknown">未評価・不明</span></div></div><div id="chart" class="chart"></div><p class="chart-foot">的中は翌日高値、下落は前日終値比の翌日終値で確認します。その他の不的中には終値不明も含みます。</p></article><article class="panel breakdown"><p class="eyebrow">PERIOD SUMMARY</p><h2>評価の内訳</h2><div id="donut" class="donut"><span id="donut-label">—</span></div><p id="period-note" class="chart-foot">—</p></article></section>
     <section class="panel"><div class="section-title"><div><p class="eyebrow">HISTORY</p><h2>日次ファイルと評価状況</h2></div><span id="range-label" class="muted"></span></div><div class="table-scroll"><table><caption class="sr-only">期間内の日別候補と結果</caption><thead><tr><th>候補日 → 翌営業日</th><th>候補数</th><th>的中 / 評価済み</th><th>的中率</th><th>終値下落 / 不的中</th><th>結果の保存</th><th>ファイル</th></tr></thead><tbody id="history"></tbody></table></div><p id="empty" class="empty" hidden>この期間には保存データがありません。</p></section>

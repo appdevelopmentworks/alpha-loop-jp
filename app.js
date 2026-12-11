@@ -19,6 +19,9 @@
       negative_misses:declines.length, misses_close_unknown:known.filter(r=>!r.hit&&!Number.isFinite(r.close_return)).length,
       worst_miss_close_return:declines.length?Math.min(...declines):null};
   };
+  const priceBandLabels = {below_1000:"1,000円未満", "1000_to_1200":"1,000〜1,200円", above_1200:"1,200円超（旧条件）", unknown:"価格不明"};
+  const priceBandStats = days => Object.fromEntries(Object.keys(priceBandLabels).map(key =>
+    [key, stats(days.map(day => ({...day, candidates:day.candidates.filter(row => (row.price_band || "unknown") === key)})))]));
   const filterDays = (days, cohort, start, end) => days.filter(d => cohortKey(d) === cohort && d.session >= start && d.session <= end);
   const shiftDate = (value, delta) => { const date = new Date(value + "T00:00:00Z"); date.setUTCDate(date.getUTCDate()+delta); return date.toISOString().slice(0,10); };
   const csvCell = value => {
@@ -26,7 +29,7 @@
     if (typeof value === "string" && /^[=+\-@\t\r\n]/.test(text)) text = "'"+text;
     return '"'+text.replaceAll('"','""')+'"';
   };
-  if (typeof module !== "undefined") module.exports = {stats, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
+  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
   if (typeof document === "undefined") return;
   const $ = id => document.getElementById(id);
   const number = n => n.toLocaleString("ja-JP");
@@ -37,11 +40,11 @@
   let data, cohort, period=30, selected;
 
   function download(day, results) {
-    const columns = ["候補日","翌営業日","データ区分","条件版","コード","銘柄名","市場","候補区分"];
+    const columns = ["候補日","翌営業日","データ区分","条件版","コード","銘柄名","市場","候補区分","候補日の終値_円","候補日の価格帯"];
     if (results) columns.push("判定状態","的中","翌日高値上昇率","翌日終値騰落率_前日終値比","不的中かつ終値下落","約定情報");
     const lines = [columns.map(csvCell).join(",")];
     for (const r of day.candidates) {
-      const values = [day.session,day.next_session,day.data_grade,day.strategy_version,r.symbol,r.name,r.market,r.stage];
+      const values = [day.session,day.next_session,day.data_grade,day.strategy_version,r.symbol,r.name,r.market,r.stage,r.forecast_close_jpy,priceBandLabels[r.price_band]||"価格不明"];
       if (results) values.push(r.outcome_status,r.hit,r.high_return,r.close_return,typeof r.hit === "boolean" && Number.isFinite(r.close_return)?negativeMiss(r):null,r.execution_status);
       lines.push(values.map(csvCell).join(","));
     }
@@ -111,6 +114,13 @@
     text("hit-total",`${sum.hits} / ${sum.evaluated}`);text("miss-total",number(sum.misses));text("unknown-total",number(sum.unknown));
     text("negative-total",number(sum.negative_misses));
     text("negative-note",`最大下落 ${signedPercent(sum.worst_miss_close_return)}（終値） / 終値不明 ${sum.misses_close_unknown}件`);
+    $("price-bands").replaceChildren();
+    for (const [key, s] of Object.entries(priceBandStats(days))) {
+      const tr=node("tr");
+      tr.append(node("td",priceBandLabels[key]),node("td",number(s.candidates)),node("td",`${s.hits} / ${s.evaluated}`),
+        node("td",number(s.misses)),node("td",number(s.unknown)),node("td",percent(s.hit_rate)));
+      $("price-bands").append(tr);
+    }
     drawChart(days);
     const hitEnd=sum.candidates?sum.hits/sum.candidates*360:0, negativeEnd=sum.candidates?(sum.hits+sum.negative_misses)/sum.candidates*360:0, missEnd=sum.candidates?(sum.hits+sum.misses)/sum.candidates*360:0;
     $("donut").style.background=`conic-gradient(#099788 0deg ${hitEnd}deg,#b34b54 ${hitEnd}deg ${negativeEnd}deg,#8ba3b9 ${negativeEnd}deg ${missEnd}deg,#e0e7ee ${missEnd}deg 360deg)`;
@@ -143,7 +153,7 @@
       if(data.schema_version!==1||!Array.isArray(data.days))throw Error("schema");
       const groups=new Map(data.days.map(d=>[cohortKey(d),d]));
       for(const [key,day] of groups){const eligibility=["observed","vendor_pit"].includes(day.data_grade)?(day.prediction_eligible?"・事前予測":"・事後集計"):"";const option=node("option",`${gradeLabel[day.data_grade]}${eligibility} / ${day.strategy_version} / 高値${day.threshold*100}%`);option.value=key;$("cohort").append(option);}
-      cohort=groups.keys().next().value;$("cohort").value=cohort||"";
+      cohort=data.days.length?cohortKey(data.days.at(-1)):undefined;$("cohort").value=cohort||"";
       $("cohort").onchange=()=>{cohort=$("cohort").value;selected=null;setPeriod(period);};
       for(const button of document.querySelectorAll("[data-period]"))button.onclick=()=>setPeriod(button.dataset.period);
       for(const id of ["start","end"])$(id).onchange=()=>setPeriod("custom");
