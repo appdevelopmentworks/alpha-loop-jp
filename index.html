@@ -25,8 +25,8 @@
   <meta name="twitter:description" content="候補・的中率・下落率をひと目で。日本株の候補と翌営業日の結果を振り返る研究用ダッシュボード。">
   <meta name="twitter:image" content="https://appdevelopmentworks.github.io/alpha-loop-jp/og-image-v1.png">
   <meta name="twitter:image:alt" content="Alpha Loop JPのロゴと、日本株の候補から翌日検証へつながる図。">
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script src="./app.js?v=2" defer></script>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script src="./app.js?v=4" defer></script>
 </head>
 <body>
   <header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">α</span><div>Alpha Loop <b>JP</b><small>日本株 · 日次候補と翌日検証</small></div></div><span class="readonly">閲覧専用</span></header>
@@ -43,6 +43,29 @@
       <article class="metric"><span>不的中</span><strong id="miss-total">—</strong><small>指定の上昇率に届かなかった候補</small></article>
       <article class="metric decline"><span>不的中のうち終値下落</span><strong id="negative-total">—</strong><small id="negative-note">最大下落 — / 終値不明 —</small></article>
       <article class="metric"><span>未評価・不明</span><strong id="unknown-total">—</strong><small>不的中には含めません</small></article>
+    </section>
+    <section class="panel" aria-labelledby="pattern-heading">
+      <div class="section-title"><h2 id="pattern-heading">3つの仮説と現行候補の比較</h2><span class="muted" id="pattern-period"></span></div>
+      <div id="pattern-content" hidden>
+        <p class="muted">同じ候補日の翌営業日高値で判定。各仮説は1日最大10銘柄です。追加的中は現行候補に入らなかった銘柄の的中数で、複数の仮説に重なる場合は各枠で数えます。</p>
+        <div class="table-scroll"><table>
+          <thead><tr><th>候補枠</th><th>延べ候補</th><th>的中 / 評価済み</th><th>的中率</th><th>未評価・不明</th><th>現行と重複</th><th>追加的中</th><th>順位を絞る前の的中率</th></tr></thead>
+          <tbody id="pattern-totals"></tbody>
+        </table></div>
+        <details class="pattern-rules"><summary>選出条件と順位の決め方</summary>
+          <p>AとCは、終値が60日高安レンジの下側40％以内、直近5日の最高値と最安値の差が終値の8％以内。出来高比は直近5日の中央値をその前10日の中央値で割った値です。</p>
+          <p>Aは5日ごとの出来高中央値が3期間連続で増加し、出来高比が1.2倍以上。比が大きい順です。Bは直近20日の最大出来高が中央値の5倍以上、当日出来高が最大の25％以下。最大出来高の倍率が大きい順です。Cは出来高比が0.7倍以下で、比が小さい順です。</p>
+        </details>
+        <div class="section-title pattern-controls">
+          <label>候補日 <select id="pattern-date"></select></label>
+          <label>仮説 <select id="pattern-group"><option value="A">A　底値圏・出来高蓄積</option><option value="B">B　急増後の沈静化</option><option value="C">C　底値圏・出来高枯渇</option></select></label>
+          <button id="pattern-csv" class="table-action">期間内の3枠をCSVで保存</button>
+        </div>
+        <div class="table-scroll"><table>
+          <thead><tr><th>順位</th><th>コード / 銘柄名</th><th>現行候補</th><th>翌日高値の上昇率</th><th>判定</th></tr></thead>
+          <tbody id="pattern-rows"></tbody>
+        </table></div>
+      </div>
     </section>
     <section class="panel" aria-labelledby="price-band-heading">
       <div class="section-title"><h2 id="price-band-heading">価格帯別の成績</h2></div>

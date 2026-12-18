@@ -22,6 +22,20 @@
   const priceBandLabels = {below_1000:"1,000円未満", "1000_to_1200":"1,000〜1,200円", above_1200:"1,200円超（旧条件）", unknown:"価格不明"};
   const priceBandStats = days => Object.fromEntries(Object.keys(priceBandLabels).map(key =>
     [key, stats(days.map(day => ({...day, candidates:day.candidates.filter(row => (row.price_band || "unknown") === key)})))]));
+  const patternLabels = {A:"A　底値圏・出来高蓄積", B:"B　急増後の沈静化", C:"C　底値圏・出来高枯渇"};
+  function patternStats(days) {
+    const recorded = days.filter(day => day.pattern_watch);
+    const comparison = {baseline:stats(recorded)};
+    for (const key of Object.keys(patternLabels)) {
+      const groups = recorded.map(day => day.pattern_watch[key]);
+      const top = stats(groups.map(group => ({candidates:group.rows})));
+      const sum = (section, field) => groups.reduce((n, group) => n + group[section][field], 0);
+      const valid = sum("all","evaluated"), hits = sum("all","hits");
+      comparison[key] = {...top, overlap:sum("top","overlap"), extraHits:sum("top","extra_hits"),
+        allHits:hits, allValid:valid, allRate:valid ? hits/valid : null};
+    }
+    return comparison;
+  }
   const filterDays = (days, cohort, start, end) => days.filter(d => cohortKey(d) === cohort && d.session >= start && d.session <= end);
   const shiftDate = (value, delta) => { const date = new Date(value + "T00:00:00Z"); date.setUTCDate(date.getUTCDate()+delta); return date.toISOString().slice(0,10); };
   const csvCell = value => {
@@ -29,7 +43,7 @@
     if (typeof value === "string" && /^[=+\-@\t\r\n]/.test(text)) text = "'"+text;
     return '"'+text.replaceAll('"','""')+'"';
   };
-  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
+  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, patternStats, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
   if (typeof document === "undefined") return;
   const $ = id => document.getElementById(id);
   const number = n => n.toLocaleString("ja-JP");
@@ -48,9 +62,61 @@
       if (results) values.push(r.outcome_status,r.hit,r.high_return,r.close_return,typeof r.hit === "boolean" && Number.isFinite(r.close_return)?negativeMiss(r):null,r.execution_status);
       lines.push(values.map(csvCell).join(","));
     }
+    saveCsv(lines, `${day.session}_${results ? "翌日結果" : "候補一覧"}.csv`);
+  }
+
+  function saveCsv(lines, filename) {
     const url = URL.createObjectURL(new Blob(["\uFEFF"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
-    const a=node("a"); a.href=url; a.download=`${day.session}_${results ? "翌日結果" : "候補一覧"}.csv`; a.click();
+    const a=node("a"); a.href=url; a.download=filename; a.click();
     setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+
+  function renderPatterns(days) {
+    const recorded = days.filter(day => day.pattern_watch);
+    $("pattern-content").hidden = !recorded.length;
+    text("pattern-period", recorded.length ? recorded.length+"営業日分・各枠の延べ件数" : "この期間には仮説の記録がありません。");
+    if (!recorded.length) return;
+    $("pattern-totals").replaceChildren();
+    for (const [key,s] of Object.entries(patternStats(recorded))) {
+      const tr=node("tr");
+      const all = key==="baseline" ? "—" : percent(s.allRate)+"（"+s.allHits+" / "+s.allValid+"）";
+      tr.append(node("td",patternLabels[key] || "現行候補"), node("td",number(s.candidates)),
+        node("td",s.hits+" / "+s.evaluated), node("td",percent(s.hit_rate)), node("td",number(s.unknown)),
+        node("td",s.overlap ?? "—"), node("td",s.extraHits ?? "—"), node("td",all));
+      $("pattern-totals").append(tr);
+    }
+    const dates=$("pattern-date"), group=$("pattern-group");
+    dates.replaceChildren();
+    for (const day of [...recorded].reverse()) dates.append(node("option",day.session));
+    function showRows() {
+      const day=recorded.find(d => d.session===dates.value);
+      const rows=day.pattern_watch[group.value].rows, body=$("pattern-rows");
+      body.replaceChildren();
+      for (const row of rows) {
+        const tr=node("tr"), company=node("td");
+        company.append(node("strong",row.symbol),node("small",row.name));
+        const result=row.hit===true?"的中":row.hit===false?"不的中":outcomeLabel[row.outcome_status] || "不明";
+        tr.append(node("td",row.rank),company,node("td",row.baseline_selected?"重複":"別枠のみ"),
+          node("td",signedPercent(row.high_return)),node("td",result,row.hit?"positive":""));
+        body.append(tr);
+      }
+      if (!rows.length) {
+        const tr=node("tr"), td=node("td","この日は該当銘柄がありません。");
+        td.colSpan=5;tr.append(td);body.append(tr);
+      }
+    }
+    dates.onchange=group.onchange=showRows;
+    showRows();
+    $("pattern-csv").onclick=()=>{
+      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率"]];
+      for (const day of recorded) {
+        for (const [key,pattern] of Object.entries(day.pattern_watch)) {
+          for (const row of pattern.rows) lines.push([day.session,day.next_session,day.data_grade,day.strategy_version,
+            patternLabels[key],row.rank,row.symbol,row.name,row.baseline_selected,row.outcome_status,row.hit,row.high_return]);
+        }
+      }
+      saveCsv(lines.map(line=>line.map(csvCell).join(",")),recorded[0].session+"_"+recorded.at(-1).session+"_仮説別候補.csv");
+    };
   }
 
   function drawChart(days) {
@@ -121,6 +187,7 @@
         node("td",number(s.misses)),node("td",number(s.unknown)),node("td",percent(s.hit_rate)));
       $("price-bands").append(tr);
     }
+    renderPatterns(days);
     drawChart(days);
     const hitEnd=sum.candidates?sum.hits/sum.candidates*360:0, negativeEnd=sum.candidates?(sum.hits+sum.negative_misses)/sum.candidates*360:0, missEnd=sum.candidates?(sum.hits+sum.misses)/sum.candidates*360:0;
     $("donut").style.background=`conic-gradient(#099788 0deg ${hitEnd}deg,#b34b54 ${hitEnd}deg ${negativeEnd}deg,#8ba3b9 ${negativeEnd}deg ${missEnd}deg,#e0e7ee ${missEnd}deg 360deg)`;
