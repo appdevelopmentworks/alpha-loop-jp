@@ -5403,37 +5403,913 @@
       "batch_status": "SUCCEEDED_WITH_GAPS",
       "candidates": [
         {
-          "close_return": null,
+          "close_return": -0.027285129604365622,
           "execution_status": "unknown",
           "forecast_close_jpy": 733.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.001364256480218281,
+          "hit": false,
           "market": "Growth",
           "name": "キッズスター",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 2,
           "stage": "PREMOVE",
           "symbol": "248A"
         },
         {
-          "close_return": null,
+          "close_return": 0.008097165991902834,
           "execution_status": "unknown",
           "forecast_close_jpy": 741.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.008097165991902834,
+          "hit": false,
           "market": "Standard",
           "name": "日東ベスト",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 10,
           "stage": "PREMOVE",
           "symbol": "2877"
         },
         {
-          "close_return": null,
+          "close_return": -0.00683371298405467,
           "execution_status": "unknown",
           "forecast_close_jpy": 439.0,
+          "high_return": 0.002277904328018223,
+          "hit": false,
+          "market": "Standard",
+          "name": "東京一番フーズ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 13,
+          "stage": "PREMOVE",
+          "symbol": "3067"
+        },
+        {
+          "close_return": 0.00641025641025641,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 312.0,
+          "high_return": 0.00641025641025641,
+          "hit": false,
+          "market": "Standard",
+          "name": "セントラル総合開発",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 7,
+          "stage": "PREMOVE",
+          "symbol": "3238"
+        },
+        {
+          "close_return": 0.0,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 231.0,
+          "high_return": 0.0,
+          "hit": false,
+          "market": "Standard",
+          "name": "エスイー",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 11,
+          "stage": "PREMOVE",
+          "symbol": "3423"
+        },
+        {
+          "close_return": 0.012244897959183673,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 245.0,
+          "high_return": 0.02857142857142857,
+          "hit": false,
+          "market": "Standard",
+          "name": "ブロードバンドタワー",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 1,
+          "stage": "EARLY",
+          "symbol": "3776"
+        },
+        {
+          "close_return": 0.04285714285714286,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 280.0,
+          "high_return": 0.04642857142857143,
+          "hit": false,
+          "market": "Standard",
+          "name": "いい生活",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 8,
+          "stage": "PREMOVE",
+          "symbol": "3796"
+        },
+        {
+          "close_return": 0.04120603015075377,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 995.0,
+          "high_return": 0.04120603015075377,
+          "hit": false,
+          "market": "Standard",
+          "name": "片倉コープアグリ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 8,
+          "stage": "EARLY",
+          "symbol": "4031"
+        },
+        {
+          "close_return": 0.004243281471004243,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 707.0,
+          "high_return": 0.028288543140028287,
+          "hit": false,
+          "market": "Standard",
+          "name": "ＵＮＩＣＯＮホールディングス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 15,
+          "stage": "PREMOVE",
+          "symbol": "407A"
+        },
+        {
+          "close_return": 0.007653061224489796,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 784.0,
+          "high_return": 0.011479591836734694,
+          "hit": false,
+          "market": "Standard",
+          "name": "ダイキアクシス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 3,
+          "stage": "EARLY",
+          "symbol": "4245"
+        },
+        {
+          "close_return": -0.011764705882352941,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 425.0,
+          "high_return": 0.0,
+          "hit": false,
+          "market": "Standard",
+          "name": "ソルクシーズ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 10,
+          "stage": "EARLY",
+          "symbol": "4284"
+        },
+        {
+          "close_return": -0.014285714285714285,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 350.0,
+          "high_return": 0.008571428571428572,
+          "hit": false,
+          "market": "Growth",
+          "name": "Ｊストリーム",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 1,
+          "stage": "PREMOVE",
+          "symbol": "4308"
+        },
+        {
+          "close_return": 0.009149130832570906,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1093.0,
+          "high_return": 0.03385178408051235,
+          "hit": false,
+          "market": "Standard",
+          "name": "アルファ",
+          "outcome_status": "ok",
+          "price_band": "1000_to_1200",
+          "rank": 5,
+          "stage": "PREMOVE",
+          "symbol": "4760"
+        },
+        {
+          "close_return": -0.004329004329004329,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 924.0,
+          "high_return": 0.006493506493506494,
+          "hit": false,
+          "market": "Growth",
+          "name": "オープンワーク",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 9,
+          "stage": "EARLY",
+          "symbol": "5139"
+        },
+        {
+          "close_return": -0.002844950213371266,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 703.0,
+          "high_return": 0.004267425320056899,
+          "hit": false,
+          "market": "Standard",
+          "name": "イトーヨーギョー",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 16,
+          "stage": "PREMOVE",
+          "symbol": "5287"
+        },
+        {
+          "close_return": -0.010080645161290322,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 992.0,
+          "high_return": 0.0,
+          "hit": false,
+          "market": "Growth",
+          "name": "ビタブリッドジャパン",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 17,
+          "stage": "PREMOVE",
+          "symbol": "542A"
+        },
+        {
+          "close_return": -0.020316027088036117,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 443.0,
+          "high_return": 0.0,
+          "hit": false,
+          "market": "Standard",
+          "name": "ヒトトヒトホールディングス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 11,
+          "stage": "EARLY",
+          "symbol": "549A"
+        },
+        {
+          "close_return": 0.016494845360824743,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 970.0,
+          "high_return": 0.018556701030927835,
+          "hit": false,
+          "market": "Growth",
+          "name": "Ｇｌｏｂｅｅ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 3,
+          "stage": "PREMOVE",
+          "symbol": "5575"
+        },
+        {
+          "close_return": 0.0,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 348.0,
+          "high_return": 0.0,
+          "hit": false,
+          "market": "Standard",
+          "name": "ウチヤマホールディングス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 19,
+          "stage": "PREMOVE",
+          "symbol": "6059"
+        },
+        {
+          "close_return": -0.020477815699658702,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 293.0,
+          "high_return": -0.013651877133105802,
+          "hit": false,
+          "market": "Growth",
+          "name": "ＣＲＧホールディングス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 12,
+          "stage": "PREMOVE",
+          "symbol": "7041"
+        },
+        {
+          "close_return": -0.00423728813559322,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 708.0,
+          "high_return": 0.00423728813559322,
+          "hit": false,
+          "market": "Growth",
+          "name": "Ｚｅｎｋｅｎ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 14,
+          "stage": "PREMOVE",
+          "symbol": "7371"
+        },
+        {
+          "close_return": 0.0,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 377.0,
+          "high_return": 0.002652519893899204,
+          "hit": false,
+          "market": "Growth",
+          "name": "デコルテ・ホールディングス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 4,
+          "stage": "PREMOVE",
+          "symbol": "7372"
+        },
+        {
+          "close_return": 0.003816793893129771,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 786.0,
+          "high_return": 0.011450381679389313,
+          "hit": false,
+          "market": "Standard",
+          "name": "エコートレーディング",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 9,
+          "stage": "PREMOVE",
+          "symbol": "7427"
+        },
+        {
+          "close_return": 0.011834319526627219,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 169.0,
+          "high_return": 0.03550295857988166,
+          "hit": false,
+          "market": "Standard",
+          "name": "ＮａＩＴＯ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 18,
+          "stage": "PREMOVE",
+          "symbol": "7624"
+        },
+        {
+          "close_return": 0.013636363636363636,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 220.0,
+          "high_return": 0.02727272727272727,
+          "hit": false,
+          "market": "Growth",
+          "name": "プレシジョン・システム・サイエンス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 5,
+          "stage": "EARLY",
+          "symbol": "7707"
+        },
+        {
+          "close_return": -0.035056967572304996,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1141.0,
+          "high_return": 0.0,
+          "hit": false,
+          "market": "Standard",
+          "name": "黒田精工",
+          "outcome_status": "ok",
+          "price_band": "1000_to_1200",
+          "rank": 7,
+          "stage": "EARLY",
+          "symbol": "7726"
+        },
+        {
+          "close_return": 0.027247956403269755,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 367.0,
+          "high_return": 0.035422343324250684,
+          "hit": false,
+          "market": "Growth",
+          "name": "ライズ・コンサルティング・グループ",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 4,
+          "stage": "EARLY",
+          "symbol": "9168"
+        },
+        {
+          "close_return": -0.001017293997965412,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 983.0,
+          "high_return": 0.006103763987792472,
+          "hit": false,
+          "market": "Standard",
+          "name": "日本ＢＳ放送",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 6,
+          "stage": "EARLY",
+          "symbol": "9414"
+        },
+        {
+          "close_return": -0.0037313432835820895,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 536.0,
+          "high_return": 0.018656716417910446,
+          "hit": false,
+          "market": "Standard",
+          "name": "フォーバルテレコム",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 2,
+          "stage": "EARLY",
+          "symbol": "9445"
+        },
+        {
+          "close_return": 0.0016501650165016502,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 606.0,
+          "high_return": 0.0165016501650165,
+          "hit": false,
+          "market": "Standard",
+          "name": "サカイホールディングス",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 20,
+          "stage": "PREMOVE",
+          "symbol": "9446"
+        },
+        {
+          "close_return": -0.018633540372670808,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 483.0,
+          "high_return": -0.002070393374741201,
+          "hit": false,
+          "market": "Standard",
+          "name": "平和紙業",
+          "outcome_status": "ok",
+          "price_band": "below_1000",
+          "rank": 6,
+          "stage": "PREMOVE",
+          "symbol": "9929"
+        }
+      ],
+      "completed_at": "2026-12-22T21:18:07+09:00",
+      "data_grade": "reconstructed",
+      "evaluated_at": "2026-12-23T20:22:57+09:00",
+      "evaluated_through": "2026-12-23",
+      "history_only": false,
+      "missing_target_count": 4,
+      "next_session": "2026-12-23",
+      "pattern_watch": {
+        "A": {
+          "all": {
+            "candidates": 137,
+            "evaluated": 137,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 7,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.006718924972004479,
+              "hit": false,
+              "name": "イタミアート",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "168A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "トーセ",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "4728"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.006191950464396285,
+              "hit": false,
+              "name": "ＫＬＡＳＳ",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "6233"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "Ｃａｓａ",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "7196"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0070052539404553416,
+              "hit": false,
+              "name": "アディッシュ",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "7093"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.004,
+              "hit": false,
+              "name": "田谷",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "4679"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.01487778958554729,
+              "hit": false,
+              "name": "エスエルディー",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "3223"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.003703703703703704,
+              "hit": false,
+              "name": "アルメタックス",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "5928"
+            },
+            {
+              "baseline_selected": true,
+              "high_return": 0.00641025641025641,
+              "hit": false,
+              "name": "セントラル総合開発",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "3238"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": -0.004024144869215292,
+              "hit": false,
+              "name": "プレミアアンチエイジング",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "4934"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 1,
+            "unknown": 0
+          }
+        },
+        "B": {
+          "all": {
+            "candidates": 279,
+            "evaluated": 279,
+            "extra_hits": 10,
+            "hit_rate": 0.035842293906810034,
+            "hits": 10,
+            "overlap": 0,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.014545454545454545,
+              "hit": false,
+              "name": "ＨＯＵＳＥＩ",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "5035"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.009900990099009901,
+              "hit": false,
+              "name": "イシン",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "143A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.007194244604316547,
+              "hit": false,
+              "name": "トップカルチャー",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "7640"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0044444444444444444,
+              "hit": false,
+              "name": "ＮＥ",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "441A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": -0.016666666666666666,
+              "hit": false,
+              "name": "ＪＮグループ",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "6634"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.027472527472527472,
+              "hit": false,
+              "name": "ファンデリー",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "3137"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.041379310344827586,
+              "hit": false,
+              "name": "Ｗｅｌｂｙ",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "4438"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.033707865168539325,
+              "hit": false,
+              "name": "モビルス",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "4370"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "ＥｄｕＬａｂ",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "4427"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.045871559633027525,
+              "hit": false,
+              "name": "アライドアーキテクツ",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "6081"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          }
+        },
+        "C": {
+          "all": {
+            "candidates": 91,
+            "evaluated": 91,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.016597510373443983,
+              "hit": false,
+              "name": "京進",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "4735"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "エム・エイチ・グループ",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "9439"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "ガーラ",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "4777"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.012345679012345678,
+              "hit": false,
+              "name": "オートウェーブ",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "2666"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.014344262295081968,
+              "hit": false,
+              "name": "昭和化学工業",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "4990"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.008849557522123894,
+              "hit": false,
+              "name": "トラース・オン・プロダクト",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "6696"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.021176470588235293,
+              "hit": false,
+              "name": "ヤマトインターナショナル",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "8127"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": -0.0012300123001230013,
+              "hit": false,
+              "name": "イーソル",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "4420"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.009836065573770493,
+              "hit": false,
+              "name": "モイ",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "5031"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0037735849056603774,
+              "hit": false,
+              "name": "フェニックスバイオ",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "6190"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          }
+        }
+      },
+      "prediction_eligible": false,
+      "price_band_stats": {
+        "1000_to_1200": {
+          "candidates": 2,
+          "evaluated": 2,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "misses": 2,
+          "misses_close_unknown": 0,
+          "negative_misses": 1,
+          "unknown": 0,
+          "worst_miss_close_return": -0.035056967572304996
+        },
+        "above_1200": {
+          "candidates": 0,
+          "evaluated": 0,
+          "hit_rate": null,
+          "hits": 0,
+          "misses": 0,
+          "misses_close_unknown": 0,
+          "negative_misses": 0,
+          "unknown": 0,
+          "worst_miss_close_return": null
+        },
+        "below_1000": {
+          "candidates": 29,
+          "evaluated": 29,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "misses": 29,
+          "misses_close_unknown": 0,
+          "negative_misses": 13,
+          "unknown": 0,
+          "worst_miss_close_return": -0.027285129604365622
+        },
+        "unknown": {
+          "candidates": 0,
+          "evaluated": 0,
+          "hit_rate": null,
+          "hits": 0,
+          "misses": 0,
+          "misses_close_unknown": 0,
+          "negative_misses": 0,
+          "unknown": 0,
+          "worst_miss_close_return": null
+        }
+      },
+      "result_saved": true,
+      "session": "2026-12-22",
+      "stats": {
+        "candidates": 31,
+        "evaluated": 31,
+        "hit_rate": 0.0,
+        "hits": 0,
+        "misses": 31,
+        "misses_close_unknown": 0,
+        "negative_misses": 14,
+        "unknown": 0,
+        "worst_miss_close_return": -0.035056967572304996
+      },
+      "strategy_id": "price_baseline_sg600",
+      "strategy_version": "2.1.0-sg600-p1200",
+      "threshold": 0.1
+    },
+    {
+      "as_of": "2026-12-23T20:22:47+09:00",
+      "batch_status": "SUCCEEDED",
+      "candidates": [
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 437.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ゲンダイエージェンシー",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 9,
+          "stage": "PREMOVE",
+          "symbol": "2411"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 456.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "シー・ヴイ・エス・ベイエリア",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 17,
+          "stage": "PREMOVE",
+          "symbol": "2687"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 137.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "パレモ・ホールディングス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 20,
+          "stage": "PREMOVE",
+          "symbol": "2778"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 753.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ケイティケイ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 12,
+          "stage": "EARLY",
+          "symbol": "3035"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 436.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
@@ -5447,226 +6323,366 @@
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 312.0,
+          "forecast_close_jpy": 642.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
-          "name": "セントラル総合開発",
+          "name": "サイボー",
           "outcome_status": "pending",
           "price_band": "below_1000",
-          "rank": 7,
-          "stage": "PREMOVE",
-          "symbol": "3238"
+          "rank": 9,
+          "stage": "EARLY",
+          "symbol": "3123"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 231.0,
+          "forecast_close_jpy": 488.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
-          "name": "エスイー",
+          "name": "トーア紡コーポレーション",
           "outcome_status": "pending",
           "price_band": "below_1000",
-          "rank": 11,
+          "rank": 14,
           "stage": "PREMOVE",
-          "symbol": "3423"
+          "symbol": "3204"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 245.0,
+          "forecast_close_jpy": 780.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
-          "name": "ブロードバンドタワー",
+          "name": "ダイドーリミテッド",
           "outcome_status": "pending",
           "price_band": "below_1000",
+          "rank": 5,
+          "stage": "EARLY",
+          "symbol": "3205"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 719.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "フォーライフ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 16,
+          "stage": "PREMOVE",
+          "symbol": "3477"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1073.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ＡＧＳ",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
           "rank": 1,
           "stage": "EARLY",
-          "symbol": "3776"
+          "symbol": "3648"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 280.0,
+          "forecast_close_jpy": 131.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Growth",
+          "name": "アプリックス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 8,
+          "stage": "PREMOVE",
+          "symbol": "3727"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 292.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
           "name": "いい生活",
           "outcome_status": "pending",
           "price_band": "below_1000",
-          "rank": 8,
-          "stage": "PREMOVE",
+          "rank": 2,
+          "stage": "EARLY",
           "symbol": "3796"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 995.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "片倉コープアグリ",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 8,
-          "stage": "EARLY",
-          "symbol": "4031"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 707.0,
+          "forecast_close_jpy": 710.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
           "name": "ＵＮＩＣＯＮホールディングス",
           "outcome_status": "pending",
           "price_band": "below_1000",
-          "rank": 15,
+          "rank": 2,
           "stage": "PREMOVE",
           "symbol": "407A"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 784.0,
+          "forecast_close_jpy": 729.0,
           "high_return": null,
           "hit": null,
-          "market": "Standard",
-          "name": "ダイキアクシス",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 3,
-          "stage": "EARLY",
-          "symbol": "4245"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 425.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "ソルクシーズ",
+          "market": "Growth",
+          "name": "かっこ",
           "outcome_status": "pending",
           "price_band": "below_1000",
           "rank": 10,
           "stage": "EARLY",
-          "symbol": "4284"
+          "symbol": "4166"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 350.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "Ｊストリーム",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 1,
-          "stage": "PREMOVE",
-          "symbol": "4308"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 1093.0,
+          "forecast_close_jpy": 1008.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
-          "name": "アルファ",
+          "name": "日本興業",
           "outcome_status": "pending",
           "price_band": "1000_to_1200",
-          "rank": 5,
+          "rank": 12,
           "stage": "PREMOVE",
-          "symbol": "4760"
+          "symbol": "5279"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 924.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "オープンワーク",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 9,
-          "stage": "EARLY",
-          "symbol": "5139"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 703.0,
+          "forecast_close_jpy": 701.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
           "name": "イトーヨーギョー",
           "outcome_status": "pending",
           "price_band": "below_1000",
-          "rank": 16,
+          "rank": 11,
           "stage": "PREMOVE",
           "symbol": "5287"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 992.0,
+          "forecast_close_jpy": 621.0,
           "high_return": null,
           "hit": null,
-          "market": "Growth",
-          "name": "ビタブリッドジャパン",
+          "market": "Standard",
+          "name": "エンビプロ・ホールディングス",
           "outcome_status": "pending",
           "price_band": "below_1000",
-          "rank": 17,
-          "stage": "PREMOVE",
-          "symbol": "542A"
+          "rank": 7,
+          "stage": "EARLY",
+          "symbol": "5698"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 443.0,
+          "forecast_close_jpy": 158.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
-          "name": "ヒトトヒトホールディングス",
+          "name": "アマテイ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 10,
+          "stage": "PREMOVE",
+          "symbol": "5952"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 726.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ツナググループ・ホールディングス",
           "outcome_status": "pending",
           "price_band": "below_1000",
           "rank": 11,
           "stage": "EARLY",
-          "symbol": "549A"
+          "symbol": "6551"
         },
         {
           "close_return": null,
           "execution_status": "unknown",
-          "forecast_close_jpy": 970.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "Ｇｌｏｂｅｅ",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 3,
-          "stage": "PREMOVE",
-          "symbol": "5575"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 348.0,
+          "forecast_close_jpy": 545.0,
           "high_return": null,
           "hit": null,
           "market": "Standard",
-          "name": "ウチヤマホールディングス",
+          "name": "シライ電子工業",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 6,
+          "stage": "PREMOVE",
+          "symbol": "6658"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 360.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "天昇電気工業",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 8,
+          "stage": "EARLY",
+          "symbol": "6776"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 181.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ａｎｄ　ｆａｃｔｏｒｙ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 7,
+          "stage": "PREMOVE",
+          "symbol": "7035"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1088.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "初穂商事",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 4,
+          "stage": "EARLY",
+          "symbol": "7425"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 400.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "大水",
           "outcome_status": "pending",
           "price_band": "below_1000",
           "rank": 19,
           "stage": "PREMOVE",
-          "symbol": "6059"
+          "symbol": "7538"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 498.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "セブン工業",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 15,
+          "stage": "PREMOVE",
+          "symbol": "7896"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 195.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Growth",
+          "name": "ブリーチ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 1,
+          "stage": "PREMOVE",
+          "symbol": "9162"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 914.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "杉村倉庫",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 6,
+          "stage": "EARLY",
+          "symbol": "9307"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 682.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Growth",
+          "name": "アイビス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 3,
+          "stage": "PREMOVE",
+          "symbol": "9343"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 534.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "フォーバルテレコム",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 4,
+          "stage": "PREMOVE",
+          "symbol": "9445"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 607.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "サカイホールディングス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 5,
+          "stage": "PREMOVE",
+          "symbol": "9446"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1078.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ハリマビステム",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 3,
+          "stage": "EARLY",
+          "symbol": "9780"
         },
         {
           "close_return": null,
@@ -5674,241 +6690,69 @@
           "forecast_close_jpy": 293.0,
           "high_return": null,
           "hit": null,
-          "market": "Growth",
-          "name": "ＣＲＧホールディングス",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 12,
-          "stage": "PREMOVE",
-          "symbol": "7041"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 708.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "Ｚｅｎｋｅｎ",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 14,
-          "stage": "PREMOVE",
-          "symbol": "7371"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 377.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "デコルテ・ホールディングス",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 4,
-          "stage": "PREMOVE",
-          "symbol": "7372"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 786.0,
-          "high_return": null,
-          "hit": null,
           "market": "Standard",
-          "name": "エコートレーディング",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 9,
-          "stage": "PREMOVE",
-          "symbol": "7427"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 169.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "ＮａＩＴＯ",
+          "name": "シャルレ",
           "outcome_status": "pending",
           "price_band": "below_1000",
           "rank": 18,
           "stage": "PREMOVE",
-          "symbol": "7624"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 220.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "プレシジョン・システム・サイエンス",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 5,
-          "stage": "EARLY",
-          "symbol": "7707"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 1141.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "黒田精工",
-          "outcome_status": "pending",
-          "price_band": "1000_to_1200",
-          "rank": 7,
-          "stage": "EARLY",
-          "symbol": "7726"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 367.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Growth",
-          "name": "ライズ・コンサルティング・グループ",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 4,
-          "stage": "EARLY",
-          "symbol": "9168"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 983.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "日本ＢＳ放送",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 6,
-          "stage": "EARLY",
-          "symbol": "9414"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 536.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "フォーバルテレコム",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 2,
-          "stage": "EARLY",
-          "symbol": "9445"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 606.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "サカイホールディングス",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 20,
-          "stage": "PREMOVE",
-          "symbol": "9446"
-        },
-        {
-          "close_return": null,
-          "execution_status": "unknown",
-          "forecast_close_jpy": 483.0,
-          "high_return": null,
-          "hit": null,
-          "market": "Standard",
-          "name": "平和紙業",
-          "outcome_status": "pending",
-          "price_band": "below_1000",
-          "rank": 6,
-          "stage": "PREMOVE",
-          "symbol": "9929"
+          "symbol": "9885"
         }
       ],
-      "completed_at": "2026-12-22T21:18:07+09:00",
+      "completed_at": "2026-12-23T20:22:50+09:00",
       "data_grade": "reconstructed",
       "evaluated_at": null,
       "evaluated_through": null,
       "history_only": false,
-      "missing_target_count": 4,
-      "next_session": "2026-12-23",
+      "missing_target_count": 0,
+      "next_session": "2026-12-24",
       "pattern_watch": {
         "A": {
           "all": {
-            "candidates": 137,
+            "candidates": 143,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
-            "overlap": 7,
-            "unknown": 137
+            "overlap": 5,
+            "unknown": 143
           },
           "rows": [
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "イタミアート",
-              "outcome_status": "pending",
-              "rank": 1,
-              "symbol": "168A"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "トーセ",
-              "outcome_status": "pending",
-              "rank": 2,
-              "symbol": "4728"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "ＫＬＡＳＳ",
-              "outcome_status": "pending",
-              "rank": 3,
-              "symbol": "6233"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "Ｃａｓａ",
-              "outcome_status": "pending",
-              "rank": 4,
-              "symbol": "7196"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
               "name": "アディッシュ",
               "outcome_status": "pending",
-              "rank": 5,
+              "rank": 1,
               "symbol": "7093"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "田谷",
+              "name": "高知銀行",
               "outcome_status": "pending",
-              "rank": 6,
-              "symbol": "4679"
+              "rank": 2,
+              "symbol": "8416"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "イタミアート",
+              "outcome_status": "pending",
+              "rank": 3,
+              "symbol": "168A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ＳＹＳホールディングス",
+              "outcome_status": "pending",
+              "rank": 4,
+              "symbol": "3988"
             },
             {
               "baseline_selected": false,
@@ -5916,26 +6760,35 @@
               "hit": null,
               "name": "エスエルディー",
               "outcome_status": "pending",
-              "rank": 7,
+              "rank": 5,
               "symbol": "3223"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "アルメタックス",
+              "name": "トーセ",
               "outcome_status": "pending",
-              "rank": 8,
-              "symbol": "5928"
+              "rank": 6,
+              "symbol": "4728"
             },
             {
-              "baseline_selected": true,
+              "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "セントラル総合開発",
+              "name": "勤次郎",
               "outcome_status": "pending",
-              "rank": 9,
-              "symbol": "3238"
+              "rank": 7,
+              "symbol": "4013"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "グリーンモンスター",
+              "outcome_status": "pending",
+              "rank": 8,
+              "symbol": "157A"
             },
             {
               "baseline_selected": false,
@@ -5943,8 +6796,17 @@
               "hit": null,
               "name": "プレミアアンチエイジング",
               "outcome_status": "pending",
-              "rank": 10,
+              "rank": 9,
               "symbol": "4934"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "Ｃａｓａ",
+              "outcome_status": "pending",
+              "rank": 10,
+              "symbol": "7196"
             }
           ],
           "top": {
@@ -5953,19 +6815,19 @@
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
-            "overlap": 1,
+            "overlap": 0,
             "unknown": 10
           }
         },
         "B": {
           "all": {
-            "candidates": 279,
+            "candidates": 320,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
             "overlap": 0,
-            "unknown": 279
+            "unknown": 320
           },
           "rows": [
             {
@@ -5999,28 +6861,28 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＮＥ",
-              "outcome_status": "pending",
-              "rank": 4,
-              "symbol": "441A"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
               "name": "ＪＮグループ",
               "outcome_status": "pending",
-              "rank": 5,
+              "rank": 4,
               "symbol": "6634"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ファンデリー",
+              "name": "ＮＥ",
+              "outcome_status": "pending",
+              "rank": 5,
+              "symbol": "441A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "白鳩",
               "outcome_status": "pending",
               "rank": 6,
-              "symbol": "3137"
+              "symbol": "3192"
             },
             {
               "baseline_selected": false,
@@ -6035,28 +6897,28 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "モビルス",
-              "outcome_status": "pending",
-              "rank": 8,
-              "symbol": "4370"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
               "name": "ＥｄｕＬａｂ",
               "outcome_status": "pending",
-              "rank": 9,
+              "rank": 8,
               "symbol": "4427"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "アライドアーキテクツ",
+              "name": "モビルス",
+              "outcome_status": "pending",
+              "rank": 9,
+              "symbol": "4370"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ブロードバンドタワー",
               "outcome_status": "pending",
               "rank": 10,
-              "symbol": "6081"
+              "symbol": "3776"
             }
           ],
           "top": {
@@ -6071,32 +6933,23 @@
         },
         "C": {
           "all": {
-            "candidates": 91,
+            "candidates": 90,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
             "overlap": 0,
-            "unknown": 91
+            "unknown": 90
           },
           "rows": [
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "京進",
+              "name": "オートウェーブ",
               "outcome_status": "pending",
               "rank": 1,
-              "symbol": "4735"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "エム・エイチ・グループ",
-              "outcome_status": "pending",
-              "rank": 2,
-              "symbol": "9439"
+              "symbol": "2666"
             },
             {
               "baseline_selected": false,
@@ -6104,17 +6957,26 @@
               "hit": null,
               "name": "ガーラ",
               "outcome_status": "pending",
-              "rank": 3,
+              "rank": 2,
               "symbol": "4777"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "オートウェーブ",
+              "name": "モイ",
+              "outcome_status": "pending",
+              "rank": 3,
+              "symbol": "5031"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "大和コンピューター",
               "outcome_status": "pending",
               "rank": 4,
-              "symbol": "2666"
+              "symbol": "3816"
             },
             {
               "baseline_selected": false,
@@ -6129,46 +6991,213 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "トラース・オン・プロダクト",
+              "name": "バリュークリエーション",
               "outcome_status": "pending",
               "rank": 6,
+              "symbol": "9238"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "エム・エイチ・グループ",
+              "outcome_status": "pending",
+              "rank": 7,
+              "symbol": "9439"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "坪田ラボ",
+              "outcome_status": "pending",
+              "rank": 8,
+              "symbol": "4890"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "トラース・オン・プロダクト",
+              "outcome_status": "pending",
+              "rank": 9,
               "symbol": "6696"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ヤマトインターナショナル",
-              "outcome_status": "pending",
-              "rank": 7,
-              "symbol": "8127"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "イーソル",
-              "outcome_status": "pending",
-              "rank": 8,
-              "symbol": "4420"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "モイ",
-              "outcome_status": "pending",
-              "rank": 9,
-              "symbol": "5031"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "フェニックスバイオ",
+              "name": "ＳＣＡＴ",
               "outcome_status": "pending",
               "rank": 10,
-              "symbol": "6190"
+              "symbol": "3974"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 10
+          }
+        },
+        "D": {
+          "all": {
+            "candidates": 3,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 3
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ＮＥ",
+              "outcome_status": "pending",
+              "rank": 1,
+              "rank_b": 5,
+              "rank_c": 27,
+              "symbol": "441A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ＡＳＡＨＩ　ＥＩＴＯホールディングス",
+              "outcome_status": "pending",
+              "rank": 2,
+              "rank_b": 34,
+              "rank_c": 12,
+              "symbol": "5341"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ソーシャルワイヤー",
+              "outcome_status": "pending",
+              "rank": 3,
+              "rank_b": 33,
+              "rank_c": 34,
+              "symbol": "3929"
+            }
+          ],
+          "top": {
+            "candidates": 3,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 3
+          }
+        },
+        "E": {
+          "all": {
+            "candidates": 59,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 59
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "エステールホールディングス",
+              "outcome_status": "pending",
+              "rank": 1,
+              "symbol": "7872"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ニックス",
+              "outcome_status": "pending",
+              "rank": 2,
+              "symbol": "4243"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "大森屋",
+              "outcome_status": "pending",
+              "rank": 3,
+              "symbol": "2917"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "極楽湯ホールディングス",
+              "outcome_status": "pending",
+              "rank": 4,
+              "symbol": "2340"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "北越メタル",
+              "outcome_status": "pending",
+              "rank": 5,
+              "symbol": "5446"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "小林洋行",
+              "outcome_status": "pending",
+              "rank": 6,
+              "symbol": "8742"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "タカショー",
+              "outcome_status": "pending",
+              "rank": 7,
+              "symbol": "7590"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "永大産業",
+              "outcome_status": "pending",
+              "rank": 8,
+              "symbol": "7822"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "大木ヘルスケアホールディングス",
+              "outcome_status": "pending",
+              "rank": 9,
+              "symbol": "3417"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ライオン事務器",
+              "outcome_status": "pending",
+              "rank": 10,
+              "symbol": "423A"
             }
           ],
           "top": {
@@ -6185,14 +7214,14 @@
       "prediction_eligible": false,
       "price_band_stats": {
         "1000_to_1200": {
-          "candidates": 2,
+          "candidates": 4,
           "evaluated": 0,
           "hit_rate": null,
           "hits": 0,
           "misses": 0,
           "misses_close_unknown": 0,
           "negative_misses": 0,
-          "unknown": 2,
+          "unknown": 4,
           "worst_miss_close_return": null
         },
         "above_1200": {
@@ -6207,14 +7236,14 @@
           "worst_miss_close_return": null
         },
         "below_1000": {
-          "candidates": 29,
+          "candidates": 28,
           "evaluated": 0,
           "hit_rate": null,
           "hits": 0,
           "misses": 0,
           "misses_close_unknown": 0,
           "negative_misses": 0,
-          "unknown": 29,
+          "unknown": 28,
           "worst_miss_close_return": null
         },
         "unknown": {
@@ -6230,16 +7259,16 @@
         }
       },
       "result_saved": false,
-      "session": "2026-12-22",
+      "session": "2026-12-23",
       "stats": {
-        "candidates": 31,
+        "candidates": 32,
         "evaluated": 0,
         "hit_rate": null,
         "hits": 0,
         "misses": 0,
         "misses_close_unknown": 0,
         "negative_misses": 0,
-        "unknown": 31,
+        "unknown": 32,
         "worst_miss_close_return": null
       },
       "strategy_id": "price_baseline_sg600",
@@ -6247,8 +7276,8 @@
       "threshold": 0.1
     }
   ],
-  "export_version": "dashboard-v4",
+  "export_version": "dashboard-v5",
   "schema_version": 1,
   "scope": "price_baseline",
-  "updated_at": "2026-12-22T21:18:12+09:00"
+  "updated_at": "2026-12-23T20:22:57+09:00"
 }

@@ -22,17 +22,19 @@
   const priceBandLabels = {below_1000:"1,000円未満", "1000_to_1200":"1,000〜1,200円", above_1200:"1,200円超（旧条件）", unknown:"価格不明"};
   const priceBandStats = days => Object.fromEntries(Object.keys(priceBandLabels).map(key =>
     [key, stats(days.map(day => ({...day, candidates:day.candidates.filter(row => (row.price_band || "unknown") === key)})))]));
-  const patternLabels = {A:"A　底値圏・出来高蓄積", B:"B　急増後の沈静化", C:"C　底値圏・出来高枯渇"};
-  function patternStats(days) {
-    const recorded = days.filter(day => day.pattern_watch);
+  const patternLabels = {A:"A　底値圏・出来高蓄積", B:"B　急増後の沈静化", C:"C　底値圏・出来高枯渇",
+    D:"D　B・C複合条件", E:"E　底値横ばい・出来高減少"};
+  const patternDays = (days, scope) => days.filter(day => [...scope].every(key => day.pattern_watch?.[key]));
+  function patternStats(days, scope = patternDays(days,"ABCDE").length ? "ABCDE" : "ABC") {
+    const recorded = patternDays(days,scope);
     const comparison = {baseline:stats(recorded)};
-    for (const key of Object.keys(patternLabels)) {
+    for (const key of scope) {
       const groups = recorded.map(day => day.pattern_watch[key]);
       const top = stats(groups.map(group => ({candidates:group.rows})));
       const sum = (section, field) => groups.reduce((n, group) => n + group[section][field], 0);
       const valid = sum("all","evaluated"), hits = sum("all","hits");
       comparison[key] = {...top, overlap:sum("top","overlap"), extraHits:sum("top","extra_hits"),
-        allHits:hits, allValid:valid, allRate:valid ? hits/valid : null};
+        allCount:sum("all","candidates"), allHits:hits, allValid:valid, allRate:valid ? hits/valid : null};
     }
     return comparison;
   }
@@ -71,13 +73,22 @@
     setTimeout(()=>URL.revokeObjectURL(url),1000);
   }
 
-  function renderPatterns(days) {
-    const recorded = days.filter(day => day.pattern_watch);
+  function renderPatterns(days, scope = patternDays(days,"ABCDE").length ? "ABCDE" : "ABC") {
+    const picker=$("pattern-scope"), summary=$("pattern-summary-csv");
+    picker.value=scope;
+    picker.onchange=()=>renderPatterns(days,picker.value);
+    const recorded = patternDays(days,scope);
     $("pattern-content").hidden = !recorded.length;
-    text("pattern-period", recorded.length ? recorded.length+"営業日分・各枠の延べ件数" : "この期間には仮説の記録がありません。");
+    summary.disabled=!recorded.length;
+    text("pattern-period", recorded.length
+      ? recorded[0].session+" 〜 "+recorded.at(-1).session+" ｜ "+recorded.length+"営業日分・各枠の延べ件数"
+      : scope==="ABCDE" ? "この期間にはD・Eの記録がありません。現行＋A〜Cを選ぶと以前の成績を確認できます。"
+        : "この期間には仮説の記録がありません。");
     if (!recorded.length) return;
+    const prefix=recorded[0].session+"_"+recorded.at(-1).session+"_"+scope;
+    const totals=patternStats(recorded,scope);
     $("pattern-totals").replaceChildren();
-    for (const [key,s] of Object.entries(patternStats(recorded))) {
+    for (const [key,s] of Object.entries(totals)) {
       const tr=node("tr");
       const all = key==="baseline" ? "—" : percent(s.allRate)+"（"+s.allHits+" / "+s.allValid+"）";
       tr.append(node("td",patternLabels[key] || "現行候補"), node("td",number(s.candidates)),
@@ -85,7 +96,22 @@
         node("td",s.overlap ?? "—"), node("td",s.extraHits ?? "—"), node("td",all));
       $("pattern-totals").append(tr);
     }
-    const dates=$("pattern-date"), group=$("pattern-group");
+    summary.onclick=()=>{
+      const lines=[["開始日","終了日","営業日数","データ区分","条件版","候補枠","延べ候補","的中","評価済み","的中率",
+        "未評価・不明","現行と重複","追加的中","条件一致全件","全件的中","全件評価済み","全件的中率"]];
+      for (const [key,s] of Object.entries(totals)) {
+        lines.push([recorded[0].session,recorded.at(-1).session,recorded.length,recorded[0].data_grade,
+          recorded[0].strategy_version,patternLabels[key] || "現行候補",s.candidates,s.hits,s.evaluated,s.hit_rate,
+          s.unknown,s.overlap,s.extraHits,s.allCount,s.allHits,s.allValid,s.allRate]);
+      }
+      saveCsv(lines.map(line=>line.map(csvCell).join(",")),prefix+"_比較表.csv");
+    };
+    const dates=$("pattern-date"), group=$("pattern-group"), previous=group.value;
+    group.replaceChildren();
+    for (const key of scope) {
+      const option=node("option",patternLabels[key]);option.value=key;group.append(option);
+    }
+    if (previous && scope.includes(previous)) group.value=previous;
     dates.replaceChildren();
     for (const day of [...recorded].reverse()) dates.append(node("option",day.session));
     function showRows() {
@@ -95,6 +121,7 @@
       for (const row of rows) {
         const tr=node("tr"), company=node("td");
         company.append(node("strong",row.symbol),node("small",row.name));
+        if (group.value==="D") company.append(node("small","B "+row.rank_b+"位 ／ C "+row.rank_c+"位"));
         const result=row.hit===true?"的中":row.hit===false?"不的中":outcomeLabel[row.outcome_status] || "不明";
         tr.append(node("td",row.rank),company,node("td",row.baseline_selected?"重複":"別枠のみ"),
           node("td",signedPercent(row.high_return)),node("td",result,row.hit?"positive":""));
@@ -108,14 +135,14 @@
     dates.onchange=group.onchange=showRows;
     showRows();
     $("pattern-csv").onclick=()=>{
-      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率"]];
+      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率","D選出時のB順位","D選出時のC順位"]];
       for (const day of recorded) {
-        for (const [key,pattern] of Object.entries(day.pattern_watch)) {
-          for (const row of pattern.rows) lines.push([day.session,day.next_session,day.data_grade,day.strategy_version,
-            patternLabels[key],row.rank,row.symbol,row.name,row.baseline_selected,row.outcome_status,row.hit,row.high_return]);
+        for (const key of scope) {
+          for (const row of day.pattern_watch[key].rows) lines.push([day.session,day.next_session,day.data_grade,day.strategy_version,
+            patternLabels[key],row.rank,row.symbol,row.name,row.baseline_selected,row.outcome_status,row.hit,row.high_return,row.rank_b,row.rank_c]);
         }
       }
-      saveCsv(lines.map(line=>line.map(csvCell).join(",")),recorded[0].session+"_"+recorded.at(-1).session+"_仮説別候補.csv");
+      saveCsv(lines.map(line=>line.map(csvCell).join(",")),prefix+"_仮説別候補.csv");
     };
   }
 
