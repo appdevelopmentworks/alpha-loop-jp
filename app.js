@@ -23,12 +23,26 @@
   const priceBandStats = days => Object.fromEntries(Object.keys(priceBandLabels).map(key =>
     [key, stats(days.map(day => ({...day, candidates:day.candidates.filter(row => (row.price_band || "unknown") === key)})))]));
   const patternLabels = {A:"A　底値圏・出来高蓄積", B:"B　急増後の沈静化", C:"C　底値圏・出来高枯渇",
-    D:"D　B・C複合条件", E:"E　底値横ばい・出来高減少"};
-  const patternDays = (days, scope) => days.filter(day => [...scope].every(key => day.pattern_watch?.[key]));
-  function patternStats(days, scope = patternDays(days,"ABCDE").length ? "ABCDE" : "ABC") {
+    D:"D　B・C複合条件", E:"E　底値横ばい・出来高減少", B2:"B2　急増日の上昇・直近の出来高優先"};
+  const scopes = {ABC:["A","B","C"], ABCDE:["A","B","C","D","E"],
+    ALL:["A","B","B2","C","D","E"], B_B2:["B","B2"]};
+  const patternDays = (days, scope) => days.filter(day => scopes[scope].every(key => day.pattern_watch?.[key]));
+  const defaultScope = days => patternDays(days,"ALL").length ? "ALL" : patternDays(days,"ABCDE").length ? "ABCDE" : "ABC";
+  function compareB(days) {
+    const result={shared:0,bOnlyHits:0,b2OnlyHits:0};
+    for (const day of patternDays(days,"B_B2")) {
+      const b=day.pattern_watch.B.rows, b2=day.pattern_watch.B2.rows;
+      const original=new Set(b.map(r=>r.symbol)), revised=new Set(b2.map(r=>r.symbol));
+      result.shared+=b.filter(r=>revised.has(r.symbol)).length;
+      result.bOnlyHits+=b.filter(r=>r.hit===true && !revised.has(r.symbol)).length;
+      result.b2OnlyHits+=b2.filter(r=>r.hit===true && !original.has(r.symbol)).length;
+    }
+    return result;
+  }
+  function patternStats(days, scope = defaultScope(days)) {
     const recorded = patternDays(days,scope);
-    const comparison = {baseline:stats(recorded)};
-    for (const key of scope) {
+    const comparison = scope==="B_B2" ? {} : {baseline:stats(recorded)};
+    for (const key of scopes[scope]) {
       const groups = recorded.map(day => day.pattern_watch[key]);
       const top = stats(groups.map(group => ({candidates:group.rows})));
       const sum = (section, field) => groups.reduce((n, group) => n + group[section][field], 0);
@@ -45,7 +59,7 @@
     if (typeof value === "string" && /^[=+\-@\t\r\n]/.test(text)) text = "'"+text;
     return '"'+text.replaceAll('"','""')+'"';
   };
-  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, patternStats, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
+  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, patternStats, compareB, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
   if (typeof document === "undefined") return;
   const $ = id => document.getElementById(id);
   const number = n => n.toLocaleString("ja-JP");
@@ -73,20 +87,31 @@
     setTimeout(()=>URL.revokeObjectURL(url),1000);
   }
 
-  function renderPatterns(days, scope = patternDays(days,"ABCDE").length ? "ABCDE" : "ABC") {
+  let chosenScope;
+  function renderPatterns(days, scope = chosenScope || defaultScope(days)) {
     const picker=$("pattern-scope"), summary=$("pattern-summary-csv");
     picker.value=scope;
-    picker.onchange=()=>renderPatterns(days,picker.value);
+    picker.onchange=()=>{chosenScope=picker.value;renderPatterns(days);};
+    const keys=scopes[scope];
     const recorded = patternDays(days,scope);
     $("pattern-content").hidden = !recorded.length;
     summary.disabled=!recorded.length;
     text("pattern-period", recorded.length
       ? recorded[0].session+" 〜 "+recorded.at(-1).session+" ｜ "+recorded.length+"営業日分・各枠の延べ件数"
+      : keys.includes("B2") ? "この期間にはB2の記録がありません。以前の成績は現行＋A〜Eまたは現行＋A〜Cで確認できます。"
       : scope==="ABCDE" ? "この期間にはD・Eの記録がありません。現行＋A〜Cを選ぶと以前の成績を確認できます。"
         : "この期間には仮説の記録がありません。");
     if (!recorded.length) return;
     const prefix=recorded[0].session+"_"+recorded.at(-1).session+"_"+scope;
     const totals=patternStats(recorded,scope);
+    $("pattern-b-pair").hidden=!totals.B2;
+    if (totals.B2) {
+      const pair=compareB(recorded), b=totals.B.hit_rate, b2=totals.B2.hit_rate;
+      const delta=b2==null || b==null ? "評価待ち" : ((b2>b?"+":"")+((b2-b)*100).toFixed(1)+"ポイント");
+      text("pattern-b-delta","上位の的中率　B "+percent(b)+" ／ B2 "+percent(b2)+"　｜　差（B2 − B） "+delta);
+      text("pattern-b-overlap","両方の上位に入った銘柄は延べ"+pair.shared+"件。評価済みのうち、Bだけの的中は"+
+        pair.bOnlyHits+"件、B2だけの的中は"+pair.b2OnlyHits+"件です。");
+    }
     $("pattern-totals").replaceChildren();
     for (const [key,s] of Object.entries(totals)) {
       const tr=node("tr");
@@ -108,10 +133,10 @@
     };
     const dates=$("pattern-date"), group=$("pattern-group"), previous=group.value;
     group.replaceChildren();
-    for (const key of scope) {
+    for (const key of keys) {
       const option=node("option",patternLabels[key]);option.value=key;group.append(option);
     }
-    if (previous && scope.includes(previous)) group.value=previous;
+    if (keys.includes(previous)) group.value=previous;
     dates.replaceChildren();
     for (const day of [...recorded].reverse()) dates.append(node("option",day.session));
     function showRows() {
@@ -122,6 +147,8 @@
         const tr=node("tr"), company=node("td");
         company.append(node("strong",row.symbol),node("small",row.name));
         if (group.value==="D") company.append(node("small","B "+row.rank_b+"位 ／ C "+row.rank_c+"位"));
+        if (group.value==="B2") company.append(node("small","B "+row.rank_b+"位 ／ 最大出来高日 "+
+          signedPercent(row.peak_day_return)+" ／ 直近5倍以上 "+(row.last_surge_age===0?"当日":row.last_surge_age+"営業日前")));
         const result=row.hit===true?"的中":row.hit===false?"不的中":outcomeLabel[row.outcome_status] || "不明";
         tr.append(node("td",row.rank),company,node("td",row.baseline_selected?"重複":"別枠のみ"),
           node("td",signedPercent(row.high_return)),node("td",result,row.hit?"positive":""));
@@ -135,11 +162,12 @@
     dates.onchange=group.onchange=showRows;
     showRows();
     $("pattern-csv").onclick=()=>{
-      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率","D選出時のB順位","D選出時のC順位"]];
+      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率","D・B2選出時のB順位","D選出時のC順位","B2最大出来高日の騰落率","B2直近5倍以上からの営業日数"]];
       for (const day of recorded) {
-        for (const key of scope) {
+        for (const key of keys) {
           for (const row of day.pattern_watch[key].rows) lines.push([day.session,day.next_session,day.data_grade,day.strategy_version,
-            patternLabels[key],row.rank,row.symbol,row.name,row.baseline_selected,row.outcome_status,row.hit,row.high_return,row.rank_b,row.rank_c]);
+            patternLabels[key],row.rank,row.symbol,row.name,row.baseline_selected,row.outcome_status,row.hit,row.high_return,
+            row.rank_b,row.rank_c,row.peak_day_return,row.last_surge_age]);
         }
       }
       saveCsv(lines.map(line=>line.map(csvCell).join(",")),prefix+"_仮説別候補.csv");
