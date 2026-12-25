@@ -25,14 +25,14 @@
   <meta name="twitter:description" content="候補・的中率・下落率をひと目で。日本株の候補と翌営業日の結果を振り返る研究用ダッシュボード。">
   <meta name="twitter:image" content="https://appdevelopmentworks.github.io/alpha-loop-jp/og-image-v1.png">
   <meta name="twitter:image:alt" content="Alpha Loop JPのロゴと、日本株の候補から翌日検証へつながる図。">
-  <link rel="stylesheet" href="./style.css?v=6">
-  <script src="./app.js?v=6" defer></script>
+  <link rel="stylesheet" href="./style.css?v=7">
+  <script src="./app.js?v=7" defer></script>
 </head>
 <body>
   <header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">α</span><div>Alpha Loop <b>JP</b><small>日本株 · 日次候補と翌日検証</small></div></div><span class="readonly">閲覧専用</span></header>
   <main>
     <p class="muted">新条件はスタンダード・グロース、時価総額600億円以下、当日終値1,200円以下。条件版ごとに集計し、価格上限のなかった旧条件と分けて表示します。条件の予測性能は検証中です。</p>
-    <section class="heading"><div><p class="eyebrow">DAILY OBSERVATORY</p><h1>候補から、結果まで。</h1><p class="sub">毎日の候補と翌営業日の値動きを、同じ基準で振り返ります。</p></div><div class="update"><span>最終データ更新</span><strong id="updated">—</strong></div></section>
+    <section class="heading"><div><p class="eyebrow">DAILY OBSERVATORY</p><h1>候補から、結果まで。</h1><p class="sub">毎日の候補を最大5営業日追跡し、条件ごとに的中率を比べます。</p></div><div class="update"><span>最終データ更新</span><strong id="updated">—</strong></div></section>
     <div id="notice" class="notice" role="status">保存データを読み込んでいます…</div>
     <section class="latest panel" aria-labelledby="latest-heading"><div><p class="eyebrow">LATEST CANDIDATES</p><h2 id="latest-heading">最新の候補</h2><p id="latest-description">—</p></div><div class="latest-number"><strong id="latest-count">—</strong><span>銘柄</span></div><div class="latest-result"><span id="latest-status">—</span><button id="latest-csv" disabled>候補CSVを保存 ↓</button></div></section>
     <section class="controls" aria-label="表示条件"><div class="periods" role="group" aria-label="集計期間"><button data-period="7">1週間</button><button data-period="14">2週間</button><button data-period="30" class="active" aria-pressed="true">1か月</button><button data-period="custom">指定期間</button></div><div class="date-controls"><label>開始<input id="start" type="date"></label><span>—</span><label>終了<input id="end" type="date"></label></div><label class="cohort-label">データ・条件版<select id="cohort"></select></label></section>
@@ -43,6 +43,40 @@
       <article class="metric"><span>不的中</span><strong id="miss-total">—</strong><small>指定の上昇率に届かなかった候補</small></article>
       <article class="metric decline"><span>不的中のうち終値下落</span><strong id="negative-total">—</strong><small id="negative-note">最大下落 — / 終値不明 —</small></article>
       <article class="metric"><span>未評価・不明</span><strong id="unknown-total">—</strong><small>不的中には含めません</small></article>
+    </section>
+    <section class="panel horizons" aria-labelledby="horizon-heading">
+      <div class="section-title pattern-controls">
+        <h2 id="horizon-heading">判定期間別の的中率</h2>
+        <label>比較対象 <select id="horizon-scope">
+          <option value="each">各条件の記録開始日から</option>
+          <option value="ALL">現行＋A〜E・B2の共通日</option>
+          <option value="B_B2">B・B2の共通日</option>
+          <option value="ABCDE">現行＋A〜Eの共通日</option>
+          <option value="ABC">現行＋A〜Cの共通日</option>
+        </select></label>
+        <label>集計方法 <select id="horizon-mode">
+          <option value="available">期限ごとの判定可能分</option>
+          <option value="fixed">5営業日分がそろった同じ候補</option>
+        </select></label>
+        <button id="horizon-csv" class="table-action">比較表をCSVで保存</button>
+      </div>
+      <p class="muted" id="horizon-note"></p>
+      <div class="table-scroll"><table class="horizon-summary" aria-label="期間別の的中率と的中件数">
+        <thead><tr><th>候補枠<span>・記録日数</span></th><th>翌<span>営業</span>日</th><th>2<span>営業</span>日以内</th><th>3<span>営業</span>日以内</th><th>5<span>営業</span>日以内</th></tr></thead>
+        <tbody id="horizon-totals"></tbody>
+      </table></div>
+      <p class="muted">各欄は的中率と「的中 / 評価済み」の延べ件数です。待ち・不明は分母に含めません。現行は全候補、仮説は当日保存した上位10件まで。同じ銘柄を別の日に選んだ場合は別々に数えます。</p>
+      <details class="pattern-rules"><summary>候補ごとの判定を確認する</summary>
+        <div class="detail-controls">
+          <label>候補枠 <select id="horizon-arm"></select></label>
+          <label>コード・銘柄名 <input id="horizon-query" type="search" placeholder="例　3727"></label>
+          <button id="horizon-detail-csv" class="table-action">判定明細をCSVで保存</button>
+        </div>
+        <div class="table-scroll horizon-list"><table>
+          <thead><tr><th>候補日</th><th>コード・銘柄名</th><th>翌営業日</th><th>2営業日以内</th><th>3営業日以内</th><th>5営業日以内</th></tr></thead>
+          <tbody id="horizon-rows"></tbody>
+        </table></div>
+      </details>
     </section>
     <section class="panel" aria-labelledby="pattern-heading">
       <div class="section-title pattern-controls">

@@ -59,7 +59,43 @@
     if (typeof value === "string" && /^[=+\-@\t\r\n]/.test(text)) text = "'"+text;
     return '"'+text.replaceAll('"','""')+'"';
   };
-  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, patternStats, compareB, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
+  const horizons = [1,2,3,5];
+  const horizonLabels = {hit:"的中", miss:"未達", pending:"判定待ち", unknown:"不明"};
+  function horizonState(day, row, h) {
+    if(h===1) {
+      if(typeof row.hit==="boolean") return row.hit ? "hit" : "miss";
+      return ["pending","horizon_incomplete"].includes(row.outcome_status) ? "pending" : "unknown";
+    }
+    if(!day.horizons || day.horizons.elapsed<h) return "pending";
+    const flags=[row.hit, ...day.horizons.paths[row.symbol].slice(0,h-1)];
+    if(flags.length!==h || flags.some(v=>typeof v!=="boolean")) return "unknown";
+    return flags.some(Boolean) ? "hit" : "miss";
+  }
+  function horizonStats(days, scope="each", fixed=false) {
+    const all=scope==="each", common=all ? days : patternDays(days,scope);
+    const keys=all ? scopes.ALL.filter(k=>days.some(d=>d.pattern_watch?.[k])) : scopes[scope];
+    const comparison={};
+    for(const key of (scope==="B_B2" ? keys : ["baseline",...keys])) {
+      const recorded=common.filter(d=>key==="baseline" || d.pattern_watch?.[key]);
+      const rows=[];
+      for(const day of recorded) {
+        const picks=key==="baseline" ? day.candidates : day.pattern_watch[key].rows;
+        for(const row of picks) {
+          const states=horizons.map(h=>horizonState(day,row,h));
+          if(!fixed || ["hit","miss"].includes(states[3])) rows.push({day,row,states});
+        }
+      }
+      const totals=horizons.map((h,i)=>{
+        const counts={hit:0,miss:0,unknown:0,pending:0};
+        for(const entry of rows) counts[entry.states[i]]++;
+        const valid=counts.hit+counts.miss;
+        return {...counts,valid,rate:valid ? counts.hit/valid : null};
+      });
+      comparison[key]={rows,totals,recorded};
+    }
+    return comparison;
+  }
+  if (typeof module !== "undefined") module.exports = {stats, priceBandStats, patternStats, horizonStats, compareB, cohortKey, filterDays, shiftDate, csvCell, negativeMiss, signedPercent};
   if (typeof document === "undefined") return;
   const $ = id => document.getElementById(id);
   const number = n => n.toLocaleString("ja-JP");
@@ -85,6 +121,75 @@
     const url = URL.createObjectURL(new Blob(["\uFEFF"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
     const a=node("a"); a.href=url; a.download=filename; a.click();
     setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+
+  function renderHorizons(days, threshold) {
+    const scope=$("horizon-scope"), mode=$("horizon-mode"), arm=$("horizon-arm"), query=$("horizon-query");
+    scope.onchange=mode.onchange=()=>renderHorizons(days,threshold);
+    const fixed=mode.value==="fixed", result=horizonStats(days,scope.value,fixed);
+    const summary=[["データ区分","条件版","比較対象","集計方法","候補枠","記録開始","記録終了","記録日数","営業日以内","的中","評価済み","的中率_%","判定待ち","不明"]];
+    const body=$("horizon-totals"), old=arm.value;
+    body.replaceChildren(); arm.replaceChildren();
+    let total=0;
+    for(const [key,{totals,recorded,rows}] of Object.entries(result)) {
+      if(!recorded.length) continue;
+      total+=rows.length;
+      const label=patternLabels[key] || "現行候補", first=recorded[0], last=recorded.at(-1);
+      const option=node("option",label);option.value=key;arm.append(option);
+      const tr=node("tr"), name=node("td",key==="baseline"?label:"仮説"+key);
+      const range=first.session.slice(5).replace("-","/")+"〜"+last.session.slice(5).replace("-","/")+" · ";
+      const dateNote=node("small");
+      dateNote.append(node("span",range),recorded.length+"日");
+      name.append(dateNote);
+      tr.append(name);
+      totals.forEach((s,i)=>{
+        const cell=node("td");
+        cell.append(node("strong",percent(s.rate)),node("small",s.hit+" / "+s.valid));
+        if(s.pending || s.unknown) {
+          const wait=node("small",null,"horizon-wait");
+          if(s.pending) wait.append(node("span","待ち "+s.pending));
+          if(s.unknown) wait.append(node("span","不明 "+s.unknown));
+          cell.append(wait);
+        }
+        tr.append(cell);
+        summary.push([first.data_grade,first.strategy_version,scope.selectedOptions[0].text,mode.selectedOptions[0].text,
+          label,first.session,last.session,recorded.length,horizons[i],s.hit,s.valid,s.rate==null?null:+(s.rate*100).toFixed(5),s.pending,s.unknown]);
+      });
+      body.append(tr);
+    }
+    const explanation="候補日終値から期限内の高値が一度でも＋"+(threshold*100).toFixed(0)+"%以上なら的中。";
+    text("horizon-note",!body.children.length ? "選択した期間・条件に共通する候補日の記録はありません。" :
+      explanation+(fixed ? (total ? "各行で同じ候補を追跡します。5営業日分に欠損があるものや判定待ちは全列から除外しています。" : "まだ5営業日分の判定がそろった候補がありません。") :
+      "期限が過ぎて全日分がそろった候補を集計するため、列ごとに分母が変わります。"));
+    const save=$("horizon-csv");
+    save.disabled=summary.length===1;
+    save.onclick=()=>saveCsv(summary.map(r=>r.map(csvCell).join(",")),"期間別的中率.csv");
+    if(result[old]?.recorded.length) arm.value=old;
+    function detail() {
+      const body=$("horizon-rows"), needle=query.value.trim().toLowerCase(), key=arm.value;
+      const lines=[["候補日","条件版","データ区分","候補枠","コード","銘柄名",...horizons.map(h=>h+"営業日以内")]];
+      body.replaceChildren();
+      for(const {day,row,states} of result[key]?.rows || []) {
+        if(!(row.symbol+" "+row.name).toLowerCase().includes(needle)) continue;
+        const tr=node("tr");
+        tr.append(node("td",day.session),node("td",row.symbol+"　"+row.name));
+        for(const s of states) {
+          const cell=node("td");
+          cell.append(node("span",horizonLabels[s],"badge "+s));
+          tr.append(cell);
+        }
+        body.prepend(tr);
+        lines.push([day.session,day.strategy_version,day.data_grade,patternLabels[key] || "現行候補",row.symbol,row.name,...states.map(s=>horizonLabels[s])]);
+      }
+      if(!body.children.length) {
+        const tr=node("tr"), td=node("td","該当する候補はありません。","empty");
+        td.colSpan=6;tr.append(td);body.append(tr);
+      }
+      $("horizon-detail-csv").disabled=lines.length===1;
+      $("horizon-detail-csv").onclick=()=>saveCsv(lines.map(r=>r.map(csvCell).join(",")),"期間別判定明細.csv");
+    }
+    arm.onchange=query.oninput=detail;
+    detail();
   }
 
   let chosenScope;
@@ -242,6 +347,7 @@
         node("td",number(s.misses)),node("td",number(s.unknown)),node("td",percent(s.hit_rate)));
       $("price-bands").append(tr);
     }
+    renderHorizons(days,threshold);
     renderPatterns(days);
     drawChart(days);
     const hitEnd=sum.candidates?sum.hits/sum.candidates*360:0, negativeEnd=sum.candidates?(sum.hits+sum.negative_misses)/sum.candidates*360:0, missEnd=sum.candidates?(sum.hits+sum.misses)/sum.candidates*360:0;

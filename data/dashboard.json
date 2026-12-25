@@ -346,6 +346,162 @@
       "evaluated_at": "2026-12-09T20:35:37+09:00",
       "evaluated_through": "2026-12-09",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "1444": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "1981": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "2806": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "2904": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3071": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3075": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "3223": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3842": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "3848": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4444": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5952": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6074": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6171": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7219": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "7367": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7506": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "7544": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7624": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7872": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7898": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7963": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "9057": [
+            false,
+            false,
+            null,
+            null
+          ],
+          "9241": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9656": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15"
+        ]
+      },
       "missing_target_count": 6,
       "next_session": "2026-12-09",
       "prediction_eligible": false,
@@ -786,6 +942,174 @@
       "evaluated_at": "2026-12-10T20:36:15+09:00",
       "evaluated_through": "2026-12-10",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "1401": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "211A": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "2179": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2221": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "2349": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "2683": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3372": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3437": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "4761": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "4926": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "4990": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5819": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "5909": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5962": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "6230": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "6239": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "7134": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "7208": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "7291": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7314": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "7368": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "7585": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7815": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7983": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9206": [
+            false,
+            null,
+            null,
+            null
+          ],
+          "9351": [
+            false,
+            null,
+            null,
+            null
+          ]
+        },
+        "sessions": [
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
       "missing_target_count": 8,
       "next_session": "2026-12-10",
       "prediction_eligible": false,
@@ -1380,6 +1704,240 @@
       "evaluated_at": "2026-12-11T20:34:32+09:00",
       "evaluated_through": "2026-12-11",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "1717": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "1967": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "2114": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2185": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "2375": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2687": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3058": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3172": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3202": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3467": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "3560": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "3566": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3804": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3953": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3997": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4026": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "4224": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "4387": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4412": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "4438": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "4441": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "4644": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4761": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "4929": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5945": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "6054": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6484": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "7487": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "7570": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "7804": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "7812": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "8119": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "8254": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "9307": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9636": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "9896": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "9929": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17"
+        ]
+      },
       "missing_target_count": 11,
       "next_session": "2026-12-11",
       "prediction_eligible": false,
@@ -1820,6 +2378,174 @@
       "evaluated_at": "2026-12-14T20:22:43+09:00",
       "evaluated_through": "2026-12-14",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "2114": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2139": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2373": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2425": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2481": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2683": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2877": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3123": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3159": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3461": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3675": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3951": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4020": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4287": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4420": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4762": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5031": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5936": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6082": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7196": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7538": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7604": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7625": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7777": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "7823": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9930": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
       "missing_target_count": 0,
       "next_session": "2026-12-14",
       "prediction_eligible": false,
@@ -2260,6 +2986,174 @@
       "evaluated_at": "2026-12-15T20:23:00+09:00",
       "evaluated_through": "2026-12-15",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "2183": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "2373": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2481": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2789": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3190": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3293": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3648": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3970": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4351": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4572": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5940": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5952": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5997": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6325": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "640A": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6467": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6888": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7425": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7919": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9033": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9204": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9262": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9414": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9723": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9846": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9972": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21"
+        ]
+      },
       "missing_target_count": 2,
       "next_session": "2026-12-15",
       "prediction_eligible": false,
@@ -2700,6 +3594,174 @@
       "evaluated_at": "2026-12-16T20:22:53+09:00",
       "evaluated_through": "2026-12-16",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "2179": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2408": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2424": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2788": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3224": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3361": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3712": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3804": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3930": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3986": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4990": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5248": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5928": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5973": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6171": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6488": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7112": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7604": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7791": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7810": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7822": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9237": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9363": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9419": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9723": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9959": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22"
+        ]
+      },
       "missing_target_count": 3,
       "next_session": "2026-12-16",
       "prediction_eligible": false,
@@ -3196,6 +4258,198 @@
       "evaluated_at": "2026-12-17T20:23:19+09:00",
       "evaluated_through": "2026-12-17",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "2183": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "2424": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3054": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3082": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3553": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4245": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4248": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4287": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4389": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4644": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4766": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4934": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5817": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "5928": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6049": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6165": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6217": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6307": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6325": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6545": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7090": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7140": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7196": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7399": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7561": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7722": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7810": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7975": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9380": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "9446": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      },
       "missing_target_count": 5,
       "next_session": "2026-12-17",
       "prediction_eligible": false,
@@ -3650,6 +4904,180 @@
       "evaluated_at": "2026-12-18T20:23:51+09:00",
       "evaluated_through": "2026-12-18",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "1382": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "1724": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2424": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2493": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2736": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3181": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3417": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3444": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "3634": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3965": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3967": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4482": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5956": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6186": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6325": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6897": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7093": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7140": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7196": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7859": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7871": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7953": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9271": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9363": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9376": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9380": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "9445": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
+        ]
+      },
       "missing_target_count": 0,
       "next_session": "2026-12-18",
       "prediction_eligible": false,
@@ -4104,6 +5532,348 @@
       "evaluated_at": "2026-12-21T21:48:59+09:00",
       "evaluated_through": "2026-12-21",
       "history_only": false,
+      "horizons": {
+        "elapsed": 5,
+        "paths": {
+          "1724": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2173": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2329": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2391": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2485": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "2778": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3011": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "303A": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3111": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3192": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3512": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "3639": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3796": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3804": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "3910": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4370": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4389": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "441A": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4427": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4438": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4482": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4679": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "469A": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4728": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "4735": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5244": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5578": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5923": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5928": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "5974": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "6063": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6198": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6634": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6696": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "6982": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "7077": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7081": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7196": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7371": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7399": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7544": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7624": [
+            false,
+            true,
+            true,
+            false
+          ],
+          "7640": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7859": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "7975": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "8023": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "8143": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "9215": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9325": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9363": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9376": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9445": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9446": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9625": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "9780": [
+            false,
+            false,
+            true,
+            true
+          ]
+        },
+        "sessions": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25"
+        ]
+      },
       "missing_target_count": 2,
       "next_session": "2026-12-21",
       "pattern_watch": {
@@ -4994,6 +6764,338 @@
       "evaluated_at": "2026-12-22T21:18:12+09:00",
       "evaluated_through": "2026-12-22",
       "history_only": false,
+      "horizons": {
+        "elapsed": 4,
+        "paths": {
+          "1435": [
+            false,
+            false,
+            false
+          ],
+          "143A": [
+            false,
+            false,
+            false
+          ],
+          "151A": [
+            false,
+            false,
+            false
+          ],
+          "2493": [
+            false,
+            false,
+            false
+          ],
+          "2666": [
+            false,
+            false,
+            false
+          ],
+          "3169": [
+            false,
+            false,
+            false
+          ],
+          "3181": [
+            false,
+            false,
+            false
+          ],
+          "3192": [
+            false,
+            false,
+            false
+          ],
+          "331A": [
+            false,
+            false,
+            false
+          ],
+          "3418": [
+            false,
+            false,
+            false
+          ],
+          "3682": [
+            false,
+            false,
+            false
+          ],
+          "3796": [
+            false,
+            false,
+            false
+          ],
+          "3967": [
+            false,
+            false,
+            false
+          ],
+          "4245": [
+            false,
+            false,
+            false
+          ],
+          "4370": [
+            false,
+            false,
+            false
+          ],
+          "4379": [
+            false,
+            false,
+            false
+          ],
+          "4386": [
+            false,
+            false,
+            true
+          ],
+          "441A": [
+            false,
+            false,
+            false
+          ],
+          "4427": [
+            false,
+            false,
+            false
+          ],
+          "4438": [
+            false,
+            false,
+            false
+          ],
+          "4447": [
+            false,
+            false,
+            false
+          ],
+          "469A": [
+            false,
+            false,
+            false
+          ],
+          "4728": [
+            false,
+            false,
+            false
+          ],
+          "4735": [
+            false,
+            false,
+            false
+          ],
+          "4760": [
+            false,
+            null,
+            null
+          ],
+          "5609": [
+            false,
+            false,
+            false
+          ],
+          "5658": [
+            false,
+            false,
+            false
+          ],
+          "5928": [
+            false,
+            false,
+            false
+          ],
+          "5984": [
+            false,
+            false,
+            false
+          ],
+          "6081": [
+            false,
+            false,
+            false
+          ],
+          "6165": [
+            false,
+            true,
+            true
+          ],
+          "6189": [
+            false,
+            false,
+            false
+          ],
+          "6190": [
+            false,
+            false,
+            false
+          ],
+          "6494": [
+            false,
+            false,
+            false
+          ],
+          "6629": [
+            false,
+            true,
+            true
+          ],
+          "6634": [
+            false,
+            false,
+            false
+          ],
+          "6635": [
+            false,
+            false,
+            false
+          ],
+          "6696": [
+            false,
+            false,
+            false
+          ],
+          "6867": [
+            false,
+            false,
+            false
+          ],
+          "7022": [
+            false,
+            false,
+            false
+          ],
+          "7077": [
+            false,
+            false,
+            false
+          ],
+          "7081": [
+            false,
+            false,
+            false
+          ],
+          "7196": [
+            false,
+            false,
+            false
+          ],
+          "7361": [
+            false,
+            false,
+            false
+          ],
+          "7640": [
+            false,
+            false,
+            false
+          ],
+          "7774": [
+            false,
+            false,
+            false
+          ],
+          "7775": [
+            false,
+            false,
+            false
+          ],
+          "7807": [
+            false,
+            false,
+            false
+          ],
+          "7810": [
+            false,
+            false,
+            false
+          ],
+          "7928": [
+            false,
+            false,
+            false
+          ],
+          "8040": [
+            false,
+            false,
+            false
+          ],
+          "8077": [
+            false,
+            false,
+            false
+          ],
+          "8617": [
+            false,
+            false,
+            false
+          ],
+          "9193": [
+            false,
+            false,
+            false
+          ],
+          "9330": [
+            false,
+            false,
+            false
+          ],
+          "9337": [
+            false,
+            false,
+            false
+          ],
+          "9363": [
+            false,
+            false,
+            false
+          ],
+          "9376": [
+            false,
+            false,
+            false
+          ],
+          "9380": [
+            true,
+            true,
+            true
+          ],
+          "9439": [
+            false,
+            false,
+            false
+          ],
+          "9446": [
+            false,
+            false,
+            false
+          ],
+          "9553": [
+            false,
+            false,
+            false
+          ],
+          "9625": [
+            false,
+            false,
+            false
+          ],
+          "9713": [
+            false,
+            false,
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-28"
+        ]
+      },
       "missing_target_count": 0,
       "next_session": "2026-12-22",
       "pattern_watch": {
@@ -5842,6 +7944,258 @@
       "evaluated_at": "2026-12-23T20:22:57+09:00",
       "evaluated_through": "2026-12-23",
       "history_only": false,
+      "horizons": {
+        "elapsed": 3,
+        "paths": {
+          "143A": [
+            false,
+            false
+          ],
+          "168A": [
+            false,
+            false
+          ],
+          "248A": [
+            false,
+            false
+          ],
+          "2666": [
+            false,
+            false
+          ],
+          "2877": [
+            false,
+            false
+          ],
+          "3067": [
+            false,
+            false
+          ],
+          "3137": [
+            false,
+            false
+          ],
+          "3223": [
+            false,
+            false
+          ],
+          "3238": [
+            false,
+            false
+          ],
+          "3423": [
+            false,
+            false
+          ],
+          "3776": [
+            false,
+            false
+          ],
+          "3796": [
+            false,
+            false
+          ],
+          "4031": [
+            false,
+            false
+          ],
+          "407A": [
+            false,
+            false
+          ],
+          "4245": [
+            false,
+            false
+          ],
+          "4284": [
+            false,
+            false
+          ],
+          "4308": [
+            false,
+            false
+          ],
+          "4370": [
+            false,
+            false
+          ],
+          "441A": [
+            false,
+            false
+          ],
+          "4420": [
+            false,
+            false
+          ],
+          "4427": [
+            false,
+            false
+          ],
+          "4438": [
+            false,
+            false
+          ],
+          "4679": [
+            false,
+            false
+          ],
+          "4728": [
+            false,
+            false
+          ],
+          "4735": [
+            false,
+            false
+          ],
+          "4760": [
+            null,
+            null
+          ],
+          "4777": [
+            false,
+            false
+          ],
+          "4934": [
+            false,
+            false
+          ],
+          "4990": [
+            false,
+            false
+          ],
+          "5031": [
+            false,
+            false
+          ],
+          "5035": [
+            false,
+            false
+          ],
+          "5139": [
+            false,
+            false
+          ],
+          "5287": [
+            false,
+            false
+          ],
+          "542A": [
+            false,
+            false
+          ],
+          "549A": [
+            false,
+            false
+          ],
+          "5575": [
+            false,
+            true
+          ],
+          "5928": [
+            false,
+            false
+          ],
+          "6059": [
+            false,
+            false
+          ],
+          "6081": [
+            false,
+            false
+          ],
+          "6190": [
+            false,
+            false
+          ],
+          "6233": [
+            false,
+            false
+          ],
+          "6634": [
+            false,
+            false
+          ],
+          "6696": [
+            false,
+            false
+          ],
+          "7041": [
+            false,
+            false
+          ],
+          "7093": [
+            false,
+            false
+          ],
+          "7196": [
+            false,
+            false
+          ],
+          "7371": [
+            false,
+            false
+          ],
+          "7372": [
+            false,
+            false
+          ],
+          "7427": [
+            false,
+            false
+          ],
+          "7624": [
+            false,
+            false
+          ],
+          "7640": [
+            false,
+            false
+          ],
+          "7707": [
+            false,
+            false
+          ],
+          "7726": [
+            false,
+            false
+          ],
+          "8127": [
+            false,
+            false
+          ],
+          "9168": [
+            false,
+            false
+          ],
+          "9414": [
+            false,
+            false
+          ],
+          "9439": [
+            false,
+            false
+          ],
+          "9445": [
+            false,
+            false
+          ],
+          "9446": [
+            false,
+            false
+          ],
+          "9929": [
+            null,
+            null
+          ]
+        },
+        "sessions": [
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-28",
+          "2026-12-29"
+        ]
+      },
       "missing_target_count": 4,
       "next_session": "2026-12-23",
       "pattern_watch": {
@@ -6704,6 +9058,240 @@
       "evaluated_at": "2026-12-24T20:23:50+09:00",
       "evaluated_through": "2026-12-24",
       "history_only": false,
+      "horizons": {
+        "elapsed": 2,
+        "paths": {
+          "143A": [
+            false
+          ],
+          "157A": [
+            false
+          ],
+          "168A": [
+            false
+          ],
+          "2340": [
+            false
+          ],
+          "2411": [
+            false
+          ],
+          "2666": [
+            false
+          ],
+          "2687": [
+            false
+          ],
+          "2778": [
+            false
+          ],
+          "2917": [
+            false
+          ],
+          "3035": [
+            false
+          ],
+          "3067": [
+            false
+          ],
+          "3123": [
+            false
+          ],
+          "3192": [
+            false
+          ],
+          "3204": [
+            false
+          ],
+          "3205": [
+            false
+          ],
+          "3223": [
+            false
+          ],
+          "3417": [
+            false
+          ],
+          "3477": [
+            false
+          ],
+          "3648": [
+            false
+          ],
+          "3727": [
+            true
+          ],
+          "3776": [
+            false
+          ],
+          "3796": [
+            false
+          ],
+          "3816": [
+            false
+          ],
+          "3929": [
+            false
+          ],
+          "3974": [
+            false
+          ],
+          "3988": [
+            false
+          ],
+          "4013": [
+            false
+          ],
+          "407A": [
+            false
+          ],
+          "4166": [
+            false
+          ],
+          "423A": [
+            false
+          ],
+          "4243": [
+            false
+          ],
+          "4370": [
+            false
+          ],
+          "441A": [
+            false
+          ],
+          "4427": [
+            false
+          ],
+          "4438": [
+            false
+          ],
+          "4728": [
+            false
+          ],
+          "4777": [
+            false
+          ],
+          "4890": [
+            false
+          ],
+          "4934": [
+            false
+          ],
+          "4990": [
+            false
+          ],
+          "5031": [
+            false
+          ],
+          "5035": [
+            false
+          ],
+          "5279": [
+            false
+          ],
+          "5287": [
+            false
+          ],
+          "5341": [
+            false
+          ],
+          "5446": [
+            false
+          ],
+          "5698": [
+            false
+          ],
+          "5952": [
+            false
+          ],
+          "6551": [
+            false
+          ],
+          "6634": [
+            false
+          ],
+          "6658": [
+            false
+          ],
+          "6696": [
+            false
+          ],
+          "6776": [
+            false
+          ],
+          "7035": [
+            false
+          ],
+          "7093": [
+            false
+          ],
+          "7196": [
+            false
+          ],
+          "7425": [
+            false
+          ],
+          "7538": [
+            false
+          ],
+          "7590": [
+            false
+          ],
+          "7640": [
+            false
+          ],
+          "7822": [
+            false
+          ],
+          "7872": [
+            false
+          ],
+          "7896": [
+            false
+          ],
+          "8416": [
+            false
+          ],
+          "8742": [
+            false
+          ],
+          "9162": [
+            false
+          ],
+          "9238": [
+            false
+          ],
+          "9307": [
+            false
+          ],
+          "9343": [
+            false
+          ],
+          "9439": [
+            false
+          ],
+          "9445": [
+            false
+          ],
+          "9446": [
+            false
+          ],
+          "9780": [
+            false
+          ],
+          "9885": [
+            false
+          ]
+        },
+        "sessions": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30"
+        ]
+      },
       "missing_target_count": 0,
       "next_session": "2026-12-24",
       "pattern_watch": {
@@ -7845,6 +10433,105 @@
       "evaluated_at": "2026-12-25T20:24:49+09:00",
       "evaluated_through": "2026-12-25",
       "history_only": false,
+      "horizons": {
+        "elapsed": 1,
+        "paths": {
+          "143A": [],
+          "168A": [],
+          "1798": [],
+          "189A": [],
+          "2183": [],
+          "2459": [],
+          "265A": [],
+          "2666": [],
+          "2876": [],
+          "3067": [],
+          "3069": [],
+          "3123": [],
+          "3192": [],
+          "3223": [],
+          "3248": [],
+          "3323": [],
+          "352A": [],
+          "3566": [],
+          "3607": [],
+          "3776": [],
+          "3804": [],
+          "3816": [],
+          "386A": [],
+          "3896": [],
+          "3929": [],
+          "3940": [],
+          "3970": [],
+          "3974": [],
+          "4113": [],
+          "4335": [],
+          "4370": [],
+          "4386": [],
+          "4389": [],
+          "4391": [],
+          "441A": [],
+          "4427": [],
+          "4438": [],
+          "4496": [],
+          "4576": [],
+          "4591": [],
+          "4679": [],
+          "4728": [],
+          "472A": [],
+          "4777": [],
+          "4934": [],
+          "4990": [],
+          "5035": [],
+          "5446": [],
+          "5597": [],
+          "5906": [],
+          "5967": [],
+          "6029": [],
+          "6038": [],
+          "6046": [],
+          "604A": [],
+          "6193": [],
+          "6195": [],
+          "6217": [],
+          "6343": [],
+          "6470": [],
+          "6634": [],
+          "6748": [],
+          "6776": [],
+          "6904": [],
+          "7062": [],
+          "7068": [],
+          "7090": [],
+          "7093": [],
+          "7212": [],
+          "7256": [],
+          "7271": [],
+          "7325": [],
+          "7544": [],
+          "7555": [],
+          "7601": [],
+          "7640": [],
+          "7771": [],
+          "7983": [],
+          "8077": [],
+          "8291": [],
+          "8742": [],
+          "9238": [],
+          "9307": [],
+          "9345": [],
+          "9439": [],
+          "9872": [],
+          "9980": []
+        },
+        "sessions": [
+          "2026-12-25",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2027-01-04"
+        ]
+      },
       "missing_target_count": 0,
       "next_session": "2026-12-25",
       "pattern_watch": {
@@ -9161,6 +11848,100 @@
       "evaluated_at": null,
       "evaluated_through": null,
       "history_only": false,
+      "horizons": {
+        "elapsed": 0,
+        "paths": {
+          "143A": [],
+          "1826": [],
+          "184A": [],
+          "2304": [],
+          "2342": [],
+          "2425": [],
+          "2454": [],
+          "246A": [],
+          "2722": [],
+          "2978": [],
+          "2983": [],
+          "3067": [],
+          "3192": [],
+          "352A": [],
+          "3550": [],
+          "3796": [],
+          "3799": [],
+          "386A": [],
+          "3904": [],
+          "3918": [],
+          "3929": [],
+          "3965": [],
+          "4017": [],
+          "4243": [],
+          "4335": [],
+          "4370": [],
+          "4382": [],
+          "4387": [],
+          "441A": [],
+          "4427": [],
+          "4438": [],
+          "4576": [],
+          "4625": [],
+          "4650": [],
+          "4679": [],
+          "4728": [],
+          "4750": [],
+          "4829": [],
+          "4838": [],
+          "4934": [],
+          "5031": [],
+          "5035": [],
+          "5131": [],
+          "5290": [],
+          "5356": [],
+          "5575": [],
+          "5597": [],
+          "5618": [],
+          "5619": [],
+          "5697": [],
+          "5698": [],
+          "589A": [],
+          "5951": [],
+          "6029": [],
+          "6195": [],
+          "6292": [],
+          "6495": [],
+          "6580": [],
+          "6634": [],
+          "6964": [],
+          "6982": [],
+          "7062": [],
+          "7077": [],
+          "7080": [],
+          "7162": [],
+          "7371": [],
+          "7372": [],
+          "7555": [],
+          "7619": [],
+          "7897": [],
+          "8077": [],
+          "8181": [],
+          "8617": [],
+          "8699": [],
+          "8836": [],
+          "8996": [],
+          "9238": [],
+          "9444": [],
+          "9467": [],
+          "9799": [],
+          "9835": [],
+          "9872": []
+        },
+        "sessions": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2027-01-04",
+          "2027-01-05"
+        ]
+      },
       "missing_target_count": 1,
       "next_session": "2026-12-28",
       "pattern_watch": {
@@ -9897,7 +12678,7 @@
       "threshold": 0.1
     }
   ],
-  "export_version": "dashboard-v6",
+  "export_version": "dashboard-v7",
   "schema_version": 1,
   "scope": "price_baseline",
   "updated_at": "2026-12-25T20:24:49+09:00"
