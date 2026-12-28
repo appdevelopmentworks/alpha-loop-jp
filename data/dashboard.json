@@ -13775,6 +13775,7 @@
           "2351": [],
           "2425": [],
           "2436": [],
+          "244A": [],
           "2454": [],
           "2736": [],
           "2983": [],
@@ -13824,7 +13825,9 @@
           "6292": [],
           "6400": [],
           "6546": [],
+          "6612": [],
           "6778": [],
+          "7043": [],
           "7044": [],
           "7062": [],
           "7081": [],
@@ -13834,10 +13837,12 @@
           "7555": [],
           "7567": [],
           "7625": [],
+          "7694": [],
           "7782": [],
           "7833": [],
           "7885": [],
           "7897": [],
+          "7901": [],
           "7918": [],
           "7992": [],
           "7997": [],
@@ -13845,13 +13850,16 @@
           "8202": [],
           "8562": [],
           "8996": [],
+          "9160": [],
           "9168": [],
           "9215": [],
           "9238": [],
+          "9241": [],
           "9340": [],
           "9363": [],
           "9444": [],
-          "9467": []
+          "9467": [],
+          "9478": []
         },
         "sessions": [
           "2026-12-29",
@@ -14519,6 +14527,148 @@
             "overlap": 0,
             "unknown": 10
           }
+        },
+        "F": {
+          "all": {
+            "candidates": 35,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 35
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.09223300970873786,
+              "high_return": null,
+              "hit": null,
+              "name": "マツモト",
+              "outcome_status": "pending",
+              "rank": 1,
+              "rel_volume_20d": 52.534174553102,
+              "ret_5d": -0.029831387808041506,
+              "symbol": "7901"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.05912863070539419,
+              "high_return": null,
+              "hit": null,
+              "name": "アルー",
+              "outcome_status": "pending",
+              "rank": 2,
+              "rel_volume_20d": 7.524752475247524,
+              "ret_5d": 0.0,
+              "symbol": "7043"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.06346153846153846,
+              "high_return": null,
+              "hit": null,
+              "name": "ＳＥホールディングス・アンド・インキュベーションズ",
+              "outcome_status": "pending",
+              "rank": 3,
+              "rel_volume_20d": 7.434262948207171,
+              "ret_5d": 0.01037344398340249,
+              "symbol": "9478"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.09433962264150944,
+              "high_return": null,
+              "hit": null,
+              "name": "バルミューダ",
+              "outcome_status": "pending",
+              "rank": 4,
+              "rel_volume_20d": 6.016330038676408,
+              "ret_5d": -0.02040816326530612,
+              "symbol": "6612"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.08858603066439523,
+              "high_return": null,
+              "hit": null,
+              "name": "いつも",
+              "outcome_status": "pending",
+              "rank": 5,
+              "rel_volume_20d": 5.670436187399031,
+              "ret_5d": 0.011342155009451797,
+              "symbol": "7694"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.10909090909090909,
+              "high_return": null,
+              "hit": null,
+              "name": "オンザページ",
+              "outcome_status": "pending",
+              "rank": 6,
+              "rel_volume_20d": 5.373591707976566,
+              "ret_5d": -0.026490066225165563,
+              "symbol": "9160"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.050997782705099776,
+              "high_return": null,
+              "hit": null,
+              "name": "東京一番フーズ",
+              "outcome_status": "pending",
+              "rank": 7,
+              "rel_volume_20d": 5.07981220657277,
+              "ret_5d": -0.02947845804988662,
+              "symbol": "3067"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.08702791461412152,
+              "high_return": null,
+              "hit": null,
+              "name": "グロースエクスパートナーズ",
+              "outcome_status": "pending",
+              "rank": 8,
+              "rel_volume_20d": 4.857621440536013,
+              "ret_5d": -0.02026431718061674,
+              "symbol": "244A"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.07795473595976529,
+              "high_return": null,
+              "hit": null,
+              "name": "フューチャーリンクネットワーク",
+              "outcome_status": "pending",
+              "rank": 9,
+              "rel_volume_20d": 4.835164835164835,
+              "ret_5d": -0.028268551236749116,
+              "symbol": "9241"
+            },
+            {
+              "baseline_selected": false,
+              "high_distance_20d": -0.07865168539325842,
+              "high_return": null,
+              "hit": null,
+              "name": "ファインシンター",
+              "outcome_status": "pending",
+              "rank": 10,
+              "rel_volume_20d": 4.4785600847009,
+              "ret_5d": -0.006060606060606061,
+              "symbol": "5994"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 10
+          }
         }
       },
       "prediction_eligible": false,
@@ -14589,5 +14739,5 @@
   "export_version": "dashboard-v8",
   "schema_version": 1,
   "scope": "price_baseline",
-  "updated_at": "2026-12-28T20:24:18+09:00"
+  "updated_at": "2026-12-28T21:22:05+09:00"
 }

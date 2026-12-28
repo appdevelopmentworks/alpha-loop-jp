@@ -23,11 +23,13 @@
   const priceBandStats = days => Object.fromEntries(Object.keys(priceBandLabels).map(key =>
     [key, stats(days.map(day => ({...day, candidates:day.candidates.filter(row => (row.price_band || "unknown") === key)})))]));
   const patternLabels = {A:"A　底値圏・出来高蓄積", B:"B　急増後の沈静化", C:"C　底値圏・出来高枯渇",
-    D:"D　B・C複合条件", E:"E　底値横ばい・出来高減少", B2:"B2　急増日の上昇・直近の出来高優先"};
+    D:"D　B・C複合条件", E:"E　底値横ばい・出来高減少", B2:"B2　急増日の上昇・直近の出来高優先",
+    F:"F　底値圏・出来高急増"};
   const scopes = {ABC:["A","B","C"], ABCDE:["A","B","C","D","E"],
-    ALL:["A","B","B2","C","D","E"], B_B2:["B","B2"]};
+    ALL:["A","B","B2","C","D","E"], B_B2:["B","B2"],
+    WITH_F:["A","B","B2","C","D","E","F"], BASE_F:["F"]};
   const patternDays = (days, scope) => days.filter(day => scopes[scope].every(key => day.pattern_watch?.[key]));
-  const defaultScope = days => patternDays(days,"ALL").length ? "ALL" : patternDays(days,"ABCDE").length ? "ABCDE" : "ABC";
+  const defaultScope = days => ["WITH_F","ALL","ABCDE","ABC"].find(k=>patternDays(days,k).length) || "ABC";
   function compareB(days) {
     const result={shared:0,bOnlyHits:0,b2OnlyHits:0};
     for (const day of patternDays(days,"B_B2")) {
@@ -89,7 +91,7 @@
   }
   function horizonStats(days, scope="each", fixed=false) {
     const all=scope==="each", common=all ? days : patternDays(days,scope);
-    const keys=all ? scopes.ALL.filter(k=>days.some(d=>d.pattern_watch?.[k])) : scopes[scope];
+    const keys=all ? scopes.WITH_F.filter(k=>days.some(d=>d.pattern_watch?.[k])) : scopes[scope];
     const comparison={};
     for(const key of (scope==="B_B2" ? keys : ["baseline",...keys])) {
       const recorded=common.filter(d=>key==="baseline" || d.pattern_watch?.[key]);
@@ -219,7 +221,9 @@
       body.append(tr);
     }
     const explanation="候補日終値から期限内の高値が一度でも＋"+(threshold*100).toFixed(0)+"%以上なら的中。";
-    text("horizon-note",!body.children.length ? "選択した期間・条件に共通する候補日の記録はありません。" :
+    text("horizon-note",!body.children.length ? (scopes[scope.value]?.includes("F") ?
+      "この期間には仮説Fの記録がありません。導入前の候補日は集計に含めません。" :
+      "選択した期間・条件に共通する候補日の記録はありません。") :
       explanation+(fixed ? (total ? "各行で同じ候補を追跡します。5営業日分に欠損があるものや判定待ちは全列から除外しています。" : "まだ5営業日分の判定がそろった候補がありません。") :
       "期限が過ぎて全日分がそろった候補を集計するため、列ごとに分母が変わります。"));
     const save=$("horizon-csv");
@@ -271,6 +275,7 @@
     summary.disabled=!recorded.length;
     text("pattern-period", recorded.length
       ? recorded[0].session+" 〜 "+recorded.at(-1).session+" ｜ "+recorded.length+"営業日分・各枠の延べ件数"
+      : keys.includes("F") ? "この期間にはFの記録がありません。導入前の比較には現行＋A〜E・B2などを選択してください。"
       : keys.includes("B2") ? "この期間にはB2の記録がありません。以前の成績は現行＋A〜Eまたは現行＋A〜Cで確認できます。"
       : scope==="ABCDE" ? "この期間にはD・Eの記録がありません。現行＋A〜Cを選ぶと以前の成績を確認できます。"
         : "この期間には仮説の記録がありません。");
@@ -320,6 +325,8 @@
         const tr=node("tr"), company=node("td");
         company.append(node("strong",row.symbol),node("small",row.name));
         if (group.value==="D") company.append(node("small","B "+row.rank_b+"位 ／ C "+row.rank_c+"位"));
+        if (group.value==="F") company.append(node("small","出来高 "+row.rel_volume_20d.toFixed(2)+
+          "倍 ／ 5日騰落率 "+signedPercent(row.ret_5d)+" ／ 20日高値比 "+(row.high_distance_20d*100).toFixed(4)+"%"));
         if (group.value==="B2") company.append(node("small","B "+row.rank_b+"位 ／ 最大出来高日 "+
           signedPercent(row.peak_day_return)+" ／ 直近5倍以上 "+(row.last_surge_age===0?"当日":row.last_surge_age+"営業日前")));
         const result=row.hit===true?"的中":row.hit===false?"不的中":outcomeLabel[row.outcome_status] || "不明";
@@ -335,12 +342,12 @@
     dates.onchange=group.onchange=showRows;
     showRows();
     $("pattern-csv").onclick=()=>{
-      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率","D・B2選出時のB順位","D選出時のC順位","B2最大出来高日の騰落率","B2直近5倍以上からの営業日数"]];
+      const lines=[["候補日","翌営業日","データ区分","条件版","仮説","順位","コード","銘柄名","現行と重複","判定状態","的中","翌日高値上昇率","D・B2選出時のB順位","D選出時のC順位","B2最大出来高日の騰落率","B2直近5倍以上からの営業日数","F出来高倍率","F5日騰落率","F20日高値比"]];
       for (const day of recorded) {
         for (const key of keys) {
           for (const row of day.pattern_watch[key].rows) lines.push([day.session,day.next_session,day.data_grade,day.strategy_version,
             patternLabels[key],row.rank,row.symbol,row.name,row.baseline_selected,row.outcome_status,row.hit,row.high_return,
-            row.rank_b,row.rank_c,row.peak_day_return,row.last_surge_age]);
+            row.rank_b,row.rank_c,row.peak_day_return,row.last_surge_age,row.rel_volume_20d,row.ret_5d,row.high_distance_20d]);
         }
       }
       saveCsv(lines.map(line=>line.map(csvCell).join(",")),prefix+"_仮説別候補.csv");

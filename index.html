@@ -25,8 +25,8 @@
   <meta name="twitter:description" content="候補・的中率・下落率をひと目で。日本株の候補と翌営業日の結果を振り返る研究用ダッシュボード。">
   <meta name="twitter:image" content="https://appdevelopmentworks.github.io/alpha-loop-jp/og-image-v1.png">
   <meta name="twitter:image:alt" content="Alpha Loop JPのロゴと、日本株の候補から翌日検証へつながる図。">
-  <link rel="stylesheet" href="./style.css?v=8">
-  <script src="./app.js?v=8" defer></script>
+  <link rel="stylesheet" href="./style.css?v=9">
+  <script src="./app.js?v=9" defer></script>
 </head>
 <body>
   <header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">α</span><div>Alpha Loop <b>JP</b><small>日本株 · 日次候補と翌日検証</small></div></div><span class="readonly">閲覧専用</span></header>
@@ -49,6 +49,8 @@
         <h2 id="horizon-heading">判定期間別の的中率</h2>
         <label>比較対象 <select id="horizon-scope">
           <option value="each">各条件の記録開始日から</option>
+          <option value="WITH_F">現行＋A〜F・B2（8枠の共通日）</option>
+          <option value="BASE_F">現行とFの共通日</option>
           <option value="ALL">現行＋A〜E・B2の共通日</option>
           <option value="B_B2">B・B2の共通日</option>
           <option value="ABCDE">現行＋A〜Eの共通日</option>
@@ -97,8 +99,10 @@
     </section>
     <section class="panel" aria-labelledby="pattern-heading">
       <div class="section-title pattern-controls">
-        <h2 id="pattern-heading">現行候補と仮説A〜E・B2の比較</h2>
+        <h2 id="pattern-heading">現行候補と仮説A〜F・B2の比較</h2>
         <label>比較対象 <select id="pattern-scope">
+          <option value="WITH_F">現行＋A〜F・B2（8枠の共通日）</option>
+          <option value="BASE_F">現行とFの共通日</option>
           <option value="ALL">現行＋A〜E・B2（7枠の共通日）</option>
           <option value="B_B2">BとB2の上位10件を比較</option>
           <option value="ABCDE">現行＋A〜E（6枠の共通日）</option>
@@ -124,6 +128,7 @@
           <p>B2はBの全銘柄から、最大出来高日の終値が前日比＋3％以上の銘柄を優先します。各グループ内では出来高が20日中央値の5倍以上になった最後の日が新しい順、同日ならBの順位順です。最大出来高が同じ日が複数あれば直近の日を使い、候補日当日も含めます。</p>
           <p>Dは元のBとCでともに50位以内の銘柄。順位の合計が小さい順で、同点なら低い方の順位が上の銘柄を優先します。</p>
           <p>Eは終値が60日高安レンジの下側40％以内、直近5日の値幅が終値の5％以内で、直近15日を5日ずつに分けた出来高の中央値が順に減少した銘柄。値幅が狭い順で、同率なら60日安値に近い銘柄を優先します。</p>
+          <p>Fは当日の出来高が直前20営業日の平均の3倍以上、5営業日騰落率が−3％以上＋5％以下、終値の直前20営業日高値からの乖離率が−12％以上−5％未満。出来高倍率の高い順で、同率なら銘柄コード順です。選出には丸める前の値を使います。</p>
         </details>
         <div class="section-title pattern-controls">
           <label>候補日 <select id="pattern-date"></select></label>
