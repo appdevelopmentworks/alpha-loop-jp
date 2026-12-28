@@ -25,8 +25,8 @@
   <meta name="twitter:description" content="候補・的中率・下落率をひと目で。日本株の候補と翌営業日の結果を振り返る研究用ダッシュボード。">
   <meta name="twitter:image" content="https://appdevelopmentworks.github.io/alpha-loop-jp/og-image-v1.png">
   <meta name="twitter:image:alt" content="Alpha Loop JPのロゴと、日本株の候補から翌日検証へつながる図。">
-  <link rel="stylesheet" href="./style.css?v=7">
-  <script src="./app.js?v=7" defer></script>
+  <link rel="stylesheet" href="./style.css?v=8">
+  <script src="./app.js?v=8" defer></script>
 </head>
 <body>
   <header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">α</span><div>Alpha Loop <b>JP</b><small>日本株 · 日次候補と翌日検証</small></div></div><span class="readonly">閲覧専用</span></header>
@@ -66,14 +66,31 @@
         <tbody id="horizon-totals"></tbody>
       </table></div>
       <p class="muted">各欄は的中率と「的中 / 評価済み」の延べ件数です。待ち・不明は分母に含めません。現行は全候補、仮説は当日保存した上位10件まで。同じ銘柄を別の日に選んだ場合は別々に数えます。</p>
-      <details class="pattern-rules"><summary>候補ごとの判定を確認する</summary>
+      <div class="section-title pattern-controls arrival-title">
+        <h2 id="arrival-heading">初到達までの日数と最大下落率</h2>
+        <button id="arrival-csv" class="table-action">初到達の比較をCSVで保存</button>
+      </div>
+      <p class="muted" id="arrival-note"></p>
+      <div class="table-scroll"><table class="arrival-summary" aria-labelledby="arrival-heading">
+        <thead><tr><th>候補枠</th><th>初到達</th><th>平均日数</th><th>中央値</th><th>最大下落率の平均</th><th>最も大きい下落率</th><th>下落率の集計件数</th></tr></thead>
+        <tbody id="arrival-totals"></tbody>
+      </table></div>
+      <p class="muted">下落率は候補日終値からの下げ幅を正の値で表示します。日足から高値と安値の順序が分からない場合は、確認できた下げ幅から到達日の安値を含めた場合までを範囲で示します。始値で到達した日は、その後の安値を含めません。</p>
+      <details class="pattern-rules"><summary>何営業日目に初めて到達したか</summary>
+        <div class="table-scroll"><table class="arrival-days">
+          <thead><tr><th>候補枠</th><th>1日目</th><th>2日目</th><th>3日目</th><th>4日目</th><th>5日目</th></tr></thead>
+          <tbody id="arrival-days"></tbody>
+        </table></div>
+        <p class="muted">各候補は初到達日の欄に1回だけ数えます。日数は翌営業日を1日目とします。到達前の高値が欠けた場合は初到達日を特定できないため除外します。安値等の欠損で下落率だけ不明な場合も到達件数に含みます。</p>
+      </details>
+      <details class="pattern-rules"><summary>候補ごとの判定・初到達日・最大下落率を確認する</summary>
         <div class="detail-controls">
           <label>候補枠 <select id="horizon-arm"></select></label>
           <label>コード・銘柄名 <input id="horizon-query" type="search" placeholder="例　3727"></label>
           <button id="horizon-detail-csv" class="table-action">判定明細をCSVで保存</button>
         </div>
         <div class="table-scroll horizon-list"><table>
-          <thead><tr><th>候補日</th><th>コード・銘柄名</th><th>翌営業日</th><th>2営業日以内</th><th>3営業日以内</th><th>5営業日以内</th></tr></thead>
+          <thead><tr><th>候補日</th><th>コード・銘柄名</th><th>初到達日</th><th>最大下落率</th><th>翌営業日</th><th>2営業日以内</th><th>3営業日以内</th><th>5営業日以内</th></tr></thead>
           <tbody id="horizon-rows"></tbody>
         </table></div>
       </details>

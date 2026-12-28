@@ -347,6 +347,7 @@
       "evaluated_through": "2026-12-09",
       "history_only": false,
       "horizons": {
+        "arrivals": {},
         "elapsed": 5,
         "paths": {
           "1444": [
@@ -943,6 +944,7 @@
       "evaluated_through": "2026-12-10",
       "history_only": false,
       "horizons": {
+        "arrivals": {},
         "elapsed": 5,
         "paths": {
           "1401": [
@@ -1705,6 +1707,13 @@
       "evaluated_through": "2026-12-11",
       "history_only": false,
       "horizons": {
+        "arrivals": {
+          "4438": {
+            "day": 1,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          }
+        },
         "elapsed": 5,
         "paths": {
           "1717": [
@@ -2379,6 +2388,13 @@
       "evaluated_through": "2026-12-14",
       "history_only": false,
       "horizons": {
+        "arrivals": {
+          "7777": {
+            "day": 1,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          }
+        },
         "elapsed": 5,
         "paths": {
           "2114": [
@@ -2987,6 +3003,13 @@
       "evaluated_through": "2026-12-15",
       "history_only": false,
       "horizons": {
+        "arrivals": {
+          "2183": {
+            "day": 3,
+            "max_drop": 0.015384615384615385,
+            "min_drop": 0.015384615384615385
+          }
+        },
         "elapsed": 5,
         "paths": {
           "2183": [
@@ -3595,6 +3618,7 @@
       "evaluated_through": "2026-12-16",
       "history_only": false,
       "horizons": {
+        "arrivals": {},
         "elapsed": 5,
         "paths": {
           "2179": [
@@ -4259,6 +4283,23 @@
       "evaluated_through": "2026-12-17",
       "history_only": false,
       "horizons": {
+        "arrivals": {
+          "2183": {
+            "day": 1,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          },
+          "5817": {
+            "day": 4,
+            "max_drop": 0.02021276595744681,
+            "min_drop": 0.02021276595744681
+          },
+          "9380": {
+            "day": 5,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          }
+        },
         "elapsed": 5,
         "paths": {
           "2183": [
@@ -4905,6 +4946,18 @@
       "evaluated_through": "2026-12-18",
       "history_only": false,
       "horizons": {
+        "arrivals": {
+          "3444": {
+            "day": 2,
+            "max_drop": 0.011494252873563218,
+            "min_drop": 0.011494252873563218
+          },
+          "9380": {
+            "day": 4,
+            "max_drop": 0.006036217303822937,
+            "min_drop": 0.006036217303822937
+          }
+        },
         "elapsed": 5,
         "paths": {
           "1382": [
@@ -5533,6 +5586,33 @@
       "evaluated_through": "2026-12-21",
       "history_only": false,
       "horizons": {
+        "arrivals": {
+          "3512": {
+            "day": 1,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          },
+          "6982": {
+            "day": 5,
+            "max_drop": 0.05128205128205128,
+            "min_drop": 0.05128205128205128
+          },
+          "7624": {
+            "day": 3,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          },
+          "8143": {
+            "day": 2,
+            "max_drop": 0.041666666666666664,
+            "min_drop": 0.041666666666666664
+          },
+          "9780": {
+            "day": 4,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          }
+        },
         "elapsed": 5,
         "paths": {
           "1724": [
@@ -6765,9 +6845,32 @@
       "evaluated_through": "2026-12-22",
       "history_only": false,
       "horizons": {
-        "elapsed": 4,
+        "arrivals": {
+          "4386": {
+            "day": 4,
+            "max_drop": 0.017777777777777778,
+            "min_drop": 0.017777777777777778
+          },
+          "6165": {
+            "day": 3,
+            "max_drop": 0.0049586776859504135,
+            "min_drop": 0.0049586776859504135
+          },
+          "6629": {
+            "day": 3,
+            "max_drop": 0.008670520231213872,
+            "min_drop": 0.008670520231213872
+          },
+          "9380": {
+            "day": 2,
+            "max_drop": 0.0039447731755424065,
+            "min_drop": 0.0039447731755424065
+          }
+        },
+        "elapsed": 5,
         "paths": {
           "1435": [
+            false,
             false,
             false,
             false
@@ -6775,9 +6878,11 @@
           "143A": [
             false,
             false,
+            false,
             false
           ],
           "151A": [
+            false,
             false,
             false,
             false
@@ -6785,9 +6890,11 @@
           "2493": [
             false,
             false,
+            false,
             false
           ],
           "2666": [
+            false,
             false,
             false,
             false
@@ -6795,9 +6902,11 @@
           "3169": [
             false,
             false,
+            false,
             false
           ],
           "3181": [
+            false,
             false,
             false,
             false
@@ -6805,9 +6914,11 @@
           "3192": [
             false,
             false,
+            false,
             false
           ],
           "331A": [
+            false,
             false,
             false,
             false
@@ -6815,9 +6926,11 @@
           "3418": [
             false,
             false,
+            false,
             false
           ],
           "3682": [
+            false,
             false,
             false,
             false
@@ -6825,9 +6938,11 @@
           "3796": [
             false,
             false,
+            false,
             false
           ],
           "3967": [
+            false,
             false,
             false,
             false
@@ -6835,9 +6950,11 @@
           "4245": [
             false,
             false,
+            false,
             false
           ],
           "4370": [
+            false,
             false,
             false,
             false
@@ -6845,14 +6962,17 @@
           "4379": [
             false,
             false,
+            false,
             false
           ],
           "4386": [
             false,
             false,
+            true,
             true
           ],
           "441A": [
+            false,
             false,
             false,
             false
@@ -6860,9 +6980,11 @@
           "4427": [
             false,
             false,
+            false,
             false
           ],
           "4438": [
+            false,
             false,
             false,
             false
@@ -6870,9 +6992,11 @@
           "4447": [
             false,
             false,
+            false,
             false
           ],
           "469A": [
+            false,
             false,
             false,
             false
@@ -6880,9 +7004,11 @@
           "4728": [
             false,
             false,
+            false,
             false
           ],
           "4735": [
+            false,
             false,
             false,
             false
@@ -6890,9 +7016,11 @@
           "4760": [
             false,
             null,
+            null,
             null
           ],
           "5609": [
+            false,
             false,
             false,
             false
@@ -6900,9 +7028,11 @@
           "5658": [
             false,
             false,
+            false,
             false
           ],
           "5928": [
+            false,
             false,
             false,
             false
@@ -6910,9 +7040,11 @@
           "5984": [
             false,
             false,
+            false,
             false
           ],
           "6081": [
+            false,
             false,
             false,
             false
@@ -6920,9 +7052,11 @@
           "6165": [
             false,
             true,
+            true,
             true
           ],
           "6189": [
+            false,
             false,
             false,
             false
@@ -6930,9 +7064,11 @@
           "6190": [
             false,
             false,
+            false,
             false
           ],
           "6494": [
+            false,
             false,
             false,
             false
@@ -6940,9 +7076,11 @@
           "6629": [
             false,
             true,
+            true,
             true
           ],
           "6634": [
+            false,
             false,
             false,
             false
@@ -6950,9 +7088,11 @@
           "6635": [
             false,
             false,
+            false,
             false
           ],
           "6696": [
+            false,
             false,
             false,
             false
@@ -6960,9 +7100,11 @@
           "6867": [
             false,
             false,
+            false,
             false
           ],
           "7022": [
+            false,
             false,
             false,
             false
@@ -6970,9 +7112,11 @@
           "7077": [
             false,
             false,
+            false,
             false
           ],
           "7081": [
+            false,
             false,
             false,
             false
@@ -6980,9 +7124,11 @@
           "7196": [
             false,
             false,
+            false,
             false
           ],
           "7361": [
+            false,
             false,
             false,
             false
@@ -6990,9 +7136,11 @@
           "7640": [
             false,
             false,
+            false,
             false
           ],
           "7774": [
+            false,
             false,
             false,
             false
@@ -7000,9 +7148,11 @@
           "7775": [
             false,
             false,
+            false,
             false
           ],
           "7807": [
+            false,
             false,
             false,
             false
@@ -7010,9 +7160,11 @@
           "7810": [
             false,
             false,
+            false,
             false
           ],
           "7928": [
+            false,
             false,
             false,
             false
@@ -7020,9 +7172,11 @@
           "8040": [
             false,
             false,
+            false,
             false
           ],
           "8077": [
+            false,
             false,
             false,
             false
@@ -7030,9 +7184,11 @@
           "8617": [
             false,
             false,
+            false,
             false
           ],
           "9193": [
+            false,
             false,
             false,
             false
@@ -7040,9 +7196,11 @@
           "9330": [
             false,
             false,
+            false,
             false
           ],
           "9337": [
+            false,
             false,
             false,
             false
@@ -7050,9 +7208,11 @@
           "9363": [
             false,
             false,
+            false,
             false
           ],
           "9376": [
+            false,
             false,
             false,
             false
@@ -7060,9 +7220,11 @@
           "9380": [
             true,
             true,
+            true,
             true
           ],
           "9439": [
+            false,
             false,
             false,
             false
@@ -7070,9 +7232,11 @@
           "9446": [
             false,
             false,
+            false,
             false
           ],
           "9553": [
+            false,
             false,
             false,
             false
@@ -7080,9 +7244,11 @@
           "9625": [
             false,
             false,
+            false,
             false
           ],
           "9713": [
+            false,
             false,
             false,
             false
@@ -7945,245 +8111,312 @@
       "evaluated_through": "2026-12-23",
       "history_only": false,
       "horizons": {
-        "elapsed": 3,
+        "arrivals": {
+          "5575": {
+            "day": 3,
+            "max_drop": 0.003092783505154639,
+            "min_drop": 0.003092783505154639
+          }
+        },
+        "elapsed": 4,
         "paths": {
           "143A": [
+            false,
             false,
             false
           ],
           "168A": [
             false,
+            false,
             false
           ],
           "248A": [
+            false,
             false,
             false
           ],
           "2666": [
             false,
+            false,
             false
           ],
           "2877": [
+            false,
             false,
             false
           ],
           "3067": [
             false,
+            false,
             false
           ],
           "3137": [
+            false,
             false,
             false
           ],
           "3223": [
             false,
+            false,
             false
           ],
           "3238": [
+            false,
             false,
             false
           ],
           "3423": [
             false,
+            false,
             false
           ],
           "3776": [
+            false,
             false,
             false
           ],
           "3796": [
             false,
+            false,
             false
           ],
           "4031": [
+            false,
             false,
             false
           ],
           "407A": [
             false,
+            false,
             false
           ],
           "4245": [
+            false,
             false,
             false
           ],
           "4284": [
             false,
+            false,
             false
           ],
           "4308": [
+            false,
             false,
             false
           ],
           "4370": [
             false,
+            false,
             false
           ],
           "441A": [
+            false,
             false,
             false
           ],
           "4420": [
             false,
+            false,
             false
           ],
           "4427": [
+            false,
             false,
             false
           ],
           "4438": [
             false,
+            false,
             false
           ],
           "4679": [
+            false,
             false,
             false
           ],
           "4728": [
             false,
+            false,
             false
           ],
           "4735": [
+            false,
             false,
             false
           ],
           "4760": [
             null,
+            null,
             null
           ],
           "4777": [
+            false,
             false,
             false
           ],
           "4934": [
             false,
+            false,
             false
           ],
           "4990": [
+            false,
             false,
             false
           ],
           "5031": [
             false,
+            false,
             false
           ],
           "5035": [
+            false,
             false,
             false
           ],
           "5139": [
             false,
+            false,
             false
           ],
           "5287": [
+            false,
             false,
             false
           ],
           "542A": [
             false,
+            false,
             false
           ],
           "549A": [
+            false,
             false,
             false
           ],
           "5575": [
             false,
+            true,
             true
           ],
           "5928": [
+            false,
             false,
             false
           ],
           "6059": [
             false,
+            false,
             false
           ],
           "6081": [
+            false,
             false,
             false
           ],
           "6190": [
             false,
+            false,
             false
           ],
           "6233": [
+            false,
             false,
             false
           ],
           "6634": [
             false,
+            false,
             false
           ],
           "6696": [
+            false,
             false,
             false
           ],
           "7041": [
             false,
+            false,
             false
           ],
           "7093": [
+            false,
             false,
             false
           ],
           "7196": [
             false,
+            false,
             false
           ],
           "7371": [
+            false,
             false,
             false
           ],
           "7372": [
             false,
+            false,
             false
           ],
           "7427": [
+            false,
             false,
             false
           ],
           "7624": [
             false,
+            false,
             false
           ],
           "7640": [
+            false,
             false,
             false
           ],
           "7707": [
             false,
+            false,
             false
           ],
           "7726": [
+            false,
             false,
             false
           ],
           "8127": [
             false,
+            false,
             false
           ],
           "9168": [
+            false,
             false,
             false
           ],
           "9414": [
             false,
+            false,
             false
           ],
           "9439": [
+            false,
             false,
             false
           ],
           "9445": [
             false,
+            false,
             false
           ],
           "9446": [
             false,
+            false,
             false
           ],
           "9929": [
+            null,
             null,
             null
           ]
@@ -9059,228 +9292,314 @@
       "evaluated_through": "2026-12-24",
       "history_only": false,
       "horizons": {
-        "elapsed": 2,
+        "arrivals": {
+          "3727": {
+            "day": 2,
+            "max_drop": 0.022900763358778626,
+            "min_drop": 0.022900763358778626
+          },
+          "5341": {
+            "day": 3,
+            "max_drop": 0.007246376811594203,
+            "min_drop": 0.007246376811594203
+          }
+        },
+        "elapsed": 3,
         "paths": {
           "143A": [
+            false,
             false
           ],
           "157A": [
+            false,
             false
           ],
           "168A": [
+            false,
             false
           ],
           "2340": [
+            false,
             false
           ],
           "2411": [
+            false,
             false
           ],
           "2666": [
+            false,
             false
           ],
           "2687": [
+            false,
             false
           ],
           "2778": [
+            false,
             false
           ],
           "2917": [
+            false,
             false
           ],
           "3035": [
+            false,
             false
           ],
           "3067": [
+            false,
             false
           ],
           "3123": [
+            false,
             false
           ],
           "3192": [
+            false,
             false
           ],
           "3204": [
+            false,
             false
           ],
           "3205": [
+            false,
             false
           ],
           "3223": [
+            false,
             false
           ],
           "3417": [
+            false,
             false
           ],
           "3477": [
+            false,
             false
           ],
           "3648": [
+            false,
             false
           ],
           "3727": [
+            true,
             true
           ],
           "3776": [
+            false,
             false
           ],
           "3796": [
+            false,
             false
           ],
           "3816": [
+            false,
             false
           ],
           "3929": [
+            false,
             false
           ],
           "3974": [
+            false,
             false
           ],
           "3988": [
+            false,
             false
           ],
           "4013": [
+            false,
             false
           ],
           "407A": [
+            false,
             false
           ],
           "4166": [
+            false,
             false
           ],
           "423A": [
+            false,
             false
           ],
           "4243": [
+            false,
             false
           ],
           "4370": [
+            false,
             false
           ],
           "441A": [
+            false,
             false
           ],
           "4427": [
+            false,
             false
           ],
           "4438": [
+            false,
             false
           ],
           "4728": [
+            false,
             false
           ],
           "4777": [
+            false,
             false
           ],
           "4890": [
+            false,
             false
           ],
           "4934": [
+            false,
             false
           ],
           "4990": [
+            false,
             false
           ],
           "5031": [
+            false,
             false
           ],
           "5035": [
+            false,
             false
           ],
           "5279": [
+            false,
             false
           ],
           "5287": [
+            false,
             false
           ],
           "5341": [
-            false
+            false,
+            true
           ],
           "5446": [
+            false,
             false
           ],
           "5698": [
+            false,
             false
           ],
           "5952": [
+            false,
             false
           ],
           "6551": [
+            false,
             false
           ],
           "6634": [
+            false,
             false
           ],
           "6658": [
+            false,
             false
           ],
           "6696": [
+            false,
             false
           ],
           "6776": [
+            false,
             false
           ],
           "7035": [
+            false,
             false
           ],
           "7093": [
+            false,
             false
           ],
           "7196": [
+            false,
             false
           ],
           "7425": [
+            false,
             false
           ],
           "7538": [
+            false,
             false
           ],
           "7590": [
+            false,
             false
           ],
           "7640": [
+            false,
             false
           ],
           "7822": [
+            false,
             false
           ],
           "7872": [
+            false,
             false
           ],
           "7896": [
+            false,
             false
           ],
           "8416": [
+            false,
             false
           ],
           "8742": [
+            false,
             false
           ],
           "9162": [
+            false,
             false
           ],
           "9238": [
+            false,
             false
           ],
           "9307": [
+            false,
             false
           ],
           "9343": [
+            false,
             false
           ],
           "9439": [
+            false,
             false
           ],
           "9445": [
+            false,
             false
           ],
           "9446": [
+            false,
             false
           ],
           "9780": [
+            false,
             false
           ],
           "9885": [
+            false,
             false
           ]
         },
@@ -10434,95 +10753,286 @@
       "evaluated_through": "2026-12-25",
       "history_only": false,
       "horizons": {
-        "elapsed": 1,
+        "arrivals": {
+          "4576": {
+            "day": 1,
+            "max_drop": 0.03508771929824561,
+            "min_drop": 0.0
+          },
+          "4591": {
+            "day": 1,
+            "max_drop": 0.015384615384615385,
+            "min_drop": 0.0
+          },
+          "7068": {
+            "day": 1,
+            "max_drop": 0.0,
+            "min_drop": 0.0
+          }
+        },
+        "elapsed": 2,
         "paths": {
-          "143A": [],
-          "168A": [],
-          "1798": [],
-          "189A": [],
-          "2183": [],
-          "2459": [],
-          "265A": [],
-          "2666": [],
-          "2876": [],
-          "3067": [],
-          "3069": [],
-          "3123": [],
-          "3192": [],
-          "3223": [],
-          "3248": [],
-          "3323": [],
-          "352A": [],
-          "3566": [],
-          "3607": [],
-          "3776": [],
-          "3804": [],
-          "3816": [],
-          "386A": [],
-          "3896": [],
-          "3929": [],
-          "3940": [],
-          "3970": [],
-          "3974": [],
-          "4113": [],
-          "4335": [],
-          "4370": [],
-          "4386": [],
-          "4389": [],
-          "4391": [],
-          "441A": [],
-          "4427": [],
-          "4438": [],
-          "4496": [],
-          "4576": [],
-          "4591": [],
-          "4679": [],
-          "4728": [],
-          "472A": [],
-          "4777": [],
-          "4934": [],
-          "4990": [],
-          "5035": [],
-          "5446": [],
-          "5597": [],
-          "5906": [],
-          "5967": [],
-          "6029": [],
-          "6038": [],
-          "6046": [],
-          "604A": [],
-          "6193": [],
-          "6195": [],
-          "6217": [],
-          "6343": [],
-          "6470": [],
-          "6634": [],
-          "6748": [],
-          "6776": [],
-          "6904": [],
-          "7062": [],
-          "7068": [],
-          "7090": [],
-          "7093": [],
-          "7212": [],
-          "7256": [],
-          "7271": [],
-          "7325": [],
-          "7544": [],
-          "7555": [],
-          "7601": [],
-          "7640": [],
-          "7771": [],
-          "7983": [],
-          "8077": [],
-          "8291": [],
-          "8742": [],
-          "9238": [],
-          "9307": [],
-          "9345": [],
-          "9439": [],
-          "9872": [],
-          "9980": []
+          "143A": [
+            false
+          ],
+          "168A": [
+            false
+          ],
+          "1798": [
+            false
+          ],
+          "189A": [
+            false
+          ],
+          "2183": [
+            false
+          ],
+          "2459": [
+            false
+          ],
+          "265A": [
+            false
+          ],
+          "2666": [
+            false
+          ],
+          "2876": [
+            false
+          ],
+          "3067": [
+            false
+          ],
+          "3069": [
+            false
+          ],
+          "3123": [
+            false
+          ],
+          "3192": [
+            false
+          ],
+          "3223": [
+            false
+          ],
+          "3248": [
+            false
+          ],
+          "3323": [
+            false
+          ],
+          "352A": [
+            false
+          ],
+          "3566": [
+            false
+          ],
+          "3607": [
+            false
+          ],
+          "3776": [
+            false
+          ],
+          "3804": [
+            false
+          ],
+          "3816": [
+            false
+          ],
+          "386A": [
+            false
+          ],
+          "3896": [
+            false
+          ],
+          "3929": [
+            false
+          ],
+          "3940": [
+            false
+          ],
+          "3970": [
+            false
+          ],
+          "3974": [
+            false
+          ],
+          "4113": [
+            false
+          ],
+          "4335": [
+            false
+          ],
+          "4370": [
+            false
+          ],
+          "4386": [
+            false
+          ],
+          "4389": [
+            false
+          ],
+          "4391": [
+            false
+          ],
+          "441A": [
+            false
+          ],
+          "4427": [
+            false
+          ],
+          "4438": [
+            false
+          ],
+          "4496": [
+            false
+          ],
+          "4576": [
+            false
+          ],
+          "4591": [
+            false
+          ],
+          "4679": [
+            false
+          ],
+          "4728": [
+            false
+          ],
+          "472A": [
+            false
+          ],
+          "4777": [
+            false
+          ],
+          "4934": [
+            false
+          ],
+          "4990": [
+            false
+          ],
+          "5035": [
+            false
+          ],
+          "5446": [
+            false
+          ],
+          "5597": [
+            false
+          ],
+          "5906": [
+            false
+          ],
+          "5967": [
+            false
+          ],
+          "6029": [
+            false
+          ],
+          "6038": [
+            false
+          ],
+          "6046": [
+            false
+          ],
+          "604A": [
+            false
+          ],
+          "6193": [
+            false
+          ],
+          "6195": [
+            false
+          ],
+          "6217": [
+            false
+          ],
+          "6343": [
+            false
+          ],
+          "6470": [
+            false
+          ],
+          "6634": [
+            false
+          ],
+          "6748": [
+            false
+          ],
+          "6776": [
+            false
+          ],
+          "6904": [
+            false
+          ],
+          "7062": [
+            false
+          ],
+          "7068": [
+            true
+          ],
+          "7090": [
+            false
+          ],
+          "7093": [
+            false
+          ],
+          "7212": [
+            false
+          ],
+          "7256": [
+            false
+          ],
+          "7271": [
+            false
+          ],
+          "7325": [
+            false
+          ],
+          "7544": [
+            false
+          ],
+          "7555": [
+            false
+          ],
+          "7601": [
+            false
+          ],
+          "7640": [
+            false
+          ],
+          "7771": [
+            false
+          ],
+          "7983": [
+            false
+          ],
+          "8077": [
+            false
+          ],
+          "8291": [
+            false
+          ],
+          "8742": [
+            false
+          ],
+          "9238": [
+            false
+          ],
+          "9307": [
+            false
+          ],
+          "9345": [
+            false
+          ],
+          "9439": [
+            false
+          ],
+          "9872": [
+            false
+          ],
+          "9980": [
+            false
+          ]
         },
         "sessions": [
           "2026-12-25",
@@ -11283,560 +11793,560 @@
       "batch_status": "SUCCEEDED_WITH_GAPS",
       "candidates": [
         {
-          "close_return": null,
+          "close_return": 0.0,
           "execution_status": "unknown",
           "forecast_close_jpy": 1133.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.00794351279788173,
+          "hit": false,
           "market": "Standard",
           "name": "佐田建設",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 17,
           "stage": "EARLY",
           "symbol": "1826"
         },
         {
-          "close_return": null,
+          "close_return": 0.003303964757709251,
           "execution_status": "unknown",
           "forecast_close_jpy": 908.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.004405286343612335,
+          "hit": false,
           "market": "Standard",
           "name": "ＣＳＳホールディングス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 4,
           "stage": "PREMOVE",
           "symbol": "2304"
         },
         {
-          "close_return": null,
+          "close_return": -0.012560386473429951,
           "execution_status": "unknown",
           "forecast_close_jpy": 1035.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.01932367149758454,
+          "hit": false,
           "market": "Growth",
           "name": "アスア",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 2,
           "stage": "PREMOVE",
           "symbol": "246A"
         },
         {
-          "close_return": null,
+          "close_return": 0.003401360544217687,
           "execution_status": "unknown",
           "forecast_close_jpy": 294.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.02040816326530612,
+          "hit": false,
           "market": "Standard",
           "name": "いい生活",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 20,
           "stage": "EARLY",
           "symbol": "3796"
         },
         {
-          "close_return": null,
+          "close_return": -0.02358490566037736,
           "execution_status": "unknown",
           "forecast_close_jpy": 1060.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": -0.0009433962264150943,
+          "hit": false,
           "market": "Standard",
           "name": "キーウェアソリューションズ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 5,
           "stage": "EARLY",
           "symbol": "3799"
         },
         {
-          "close_return": null,
+          "close_return": -0.005249343832020997,
           "execution_status": "unknown",
           "forecast_close_jpy": 381.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.0,
+          "hit": false,
           "market": "Growth",
           "name": "カヤック",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 1,
           "stage": "EARLY",
           "symbol": "3904"
         },
         {
-          "close_return": null,
+          "close_return": -0.011484098939929329,
           "execution_status": "unknown",
           "forecast_close_jpy": 1132.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.023851590106007067,
+          "hit": false,
           "market": "Standard",
           "name": "ＰＣＩソリューションズ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 12,
           "stage": "EARLY",
           "symbol": "3918"
         },
         {
-          "close_return": null,
+          "close_return": 0.033165829145728645,
           "execution_status": "unknown",
           "forecast_close_jpy": 995.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.03819095477386935,
+          "hit": false,
           "market": "Standard",
           "name": "キャピタル・アセット・プランニング",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 11,
           "stage": "EARLY",
           "symbol": "3965"
         },
         {
-          "close_return": null,
+          "close_return": 0.023668639053254437,
           "execution_status": "unknown",
           "forecast_close_jpy": 169.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.029585798816568046,
+          "hit": false,
           "market": "Growth",
           "name": "クリーマ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 11,
           "stage": "PREMOVE",
           "symbol": "4017"
         },
         {
-          "close_return": null,
+          "close_return": 0.02214022140221402,
           "execution_status": "unknown",
           "forecast_close_jpy": 813.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.02214022140221402,
+          "hit": false,
           "market": "Standard",
           "name": "ニックス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 17,
           "stage": "PREMOVE",
           "symbol": "4243"
         },
         {
-          "close_return": null,
+          "close_return": -0.015057573073516387,
           "execution_status": "unknown",
           "forecast_close_jpy": 1129.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.008857395925597875,
+          "hit": false,
           "market": "Standard",
           "name": "ＩＰＳホールディングス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 14,
           "stage": "EARLY",
           "symbol": "4335"
         },
         {
-          "close_return": null,
+          "close_return": -0.01090909090909091,
           "execution_status": "unknown",
           "forecast_close_jpy": 275.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.0,
+          "hit": false,
           "market": "Standard",
           "name": "ＳＤエンターテイメント",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 16,
           "stage": "EARLY",
           "symbol": "4650"
         },
         {
-          "close_return": null,
+          "close_return": 0.016049382716049384,
           "execution_status": "unknown",
           "forecast_close_jpy": 810.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.01728395061728395,
+          "hit": false,
           "market": "Standard",
           "name": "スペースシャワーＳＫＩＹＡＫＩホールディングス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 7,
           "stage": "EARLY",
           "symbol": "4838"
         },
         {
-          "close_return": null,
+          "close_return": -0.0234375,
           "execution_status": "unknown",
           "forecast_close_jpy": 128.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": -0.0078125,
+          "hit": false,
           "market": "Growth",
           "name": "リンカーズ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 15,
           "stage": "PREMOVE",
           "symbol": "5131"
         },
         {
-          "close_return": null,
+          "close_return": 0.00856898029134533,
           "execution_status": "unknown",
           "forecast_close_jpy": 1167.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.010282776349614395,
+          "hit": false,
           "market": "Standard",
           "name": "美濃窯業",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 18,
           "stage": "PREMOVE",
           "symbol": "5356"
         },
         {
-          "close_return": null,
+          "close_return": 0.09014084507042254,
           "execution_status": "unknown",
           "forecast_close_jpy": 1065.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.09014084507042254,
+          "hit": false,
           "market": "Growth",
           "name": "Ｇｌｏｂｅｅ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 18,
           "stage": "EARLY",
           "symbol": "5575"
         },
         {
-          "close_return": null,
+          "close_return": 0.045627376425855515,
           "execution_status": "unknown",
           "forecast_close_jpy": 263.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.045627376425855515,
+          "hit": false,
           "market": "Growth",
           "name": "ナイル",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 13,
           "stage": "PREMOVE",
           "symbol": "5618"
         },
         {
-          "close_return": null,
+          "close_return": -0.01927710843373494,
           "execution_status": "unknown",
           "forecast_close_jpy": 830.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.006024096385542169,
+          "hit": false,
           "market": "Growth",
           "name": "マーソ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 5,
           "stage": "PREMOVE",
           "symbol": "5619"
         },
         {
-          "close_return": null,
+          "close_return": -0.029379760609358,
           "execution_status": "unknown",
           "forecast_close_jpy": 919.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.02176278563656148,
+          "hit": false,
           "market": "Standard",
           "name": "サンユウ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 9,
           "stage": "EARLY",
           "symbol": "5697"
         },
         {
-          "close_return": null,
+          "close_return": -0.006024096385542169,
           "execution_status": "unknown",
           "forecast_close_jpy": 664.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": -0.006024096385542169,
+          "hit": false,
           "market": "Standard",
           "name": "エンビプロ・ホールディングス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 13,
           "stage": "EARLY",
           "symbol": "5698"
         },
         {
-          "close_return": null,
+          "close_return": -0.0111731843575419,
           "execution_status": "unknown",
           "forecast_close_jpy": 179.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.0,
+          "hit": false,
           "market": "Standard",
           "name": "アトラグループ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 4,
           "stage": "EARLY",
           "symbol": "6029"
         },
         {
-          "close_return": null,
+          "close_return": 0.016049382716049384,
           "execution_status": "unknown",
           "forecast_close_jpy": 810.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.020987654320987655,
+          "hit": false,
           "market": "Standard",
           "name": "カワタ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 20,
           "stage": "PREMOVE",
           "symbol": "6292"
         },
         {
-          "close_return": null,
+          "close_return": 0.010101010101010102,
           "execution_status": "unknown",
           "forecast_close_jpy": 99.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.04040404040404041,
+          "hit": false,
           "market": "Standard",
           "name": "宮入バルブ製作所",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 3,
           "stage": "EARLY",
           "symbol": "6495"
         },
         {
-          "close_return": null,
+          "close_return": 0.044854881266490766,
           "execution_status": "unknown",
           "forecast_close_jpy": 758.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.07651715039577836,
+          "hit": false,
           "market": "Growth",
           "name": "ライトアップ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 2,
           "stage": "EARLY",
           "symbol": "6580"
         },
         {
-          "close_return": null,
+          "close_return": 0.02145922746781116,
           "execution_status": "unknown",
           "forecast_close_jpy": 699.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.02145922746781116,
+          "hit": false,
           "market": "Standard",
           "name": "サンコー",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 6,
           "stage": "PREMOVE",
           "symbol": "6964"
         },
         {
-          "close_return": null,
+          "close_return": 0.0034965034965034965,
           "execution_status": "unknown",
           "forecast_close_jpy": 572.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.015734265734265736,
+          "hit": false,
           "market": "Standard",
           "name": "リード",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 1,
           "stage": "PREMOVE",
           "symbol": "6982"
         },
         {
-          "close_return": null,
+          "close_return": -0.003134796238244514,
           "execution_status": "unknown",
           "forecast_close_jpy": 638.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.001567398119122257,
+          "hit": false,
           "market": "Growth",
           "name": "フレアス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 9,
           "stage": "PREMOVE",
           "symbol": "7062"
         },
         {
-          "close_return": null,
+          "close_return": 0.0010869565217391304,
           "execution_status": "unknown",
           "forecast_close_jpy": 920.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.006521739130434782,
+          "hit": false,
           "market": "Growth",
           "name": "ＡＬｉＮＫインターネット",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 15,
           "stage": "EARLY",
           "symbol": "7077"
         },
         {
-          "close_return": null,
+          "close_return": -0.02135678391959799,
           "execution_status": "unknown",
           "forecast_close_jpy": 796.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": -0.0037688442211055275,
+          "hit": false,
           "market": "Growth",
           "name": "スポーツフィールド",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 6,
           "stage": "EARLY",
           "symbol": "7080"
         },
         {
-          "close_return": null,
+          "close_return": 0.008450704225352112,
           "execution_status": "unknown",
           "forecast_close_jpy": 710.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.05352112676056338,
+          "hit": false,
           "market": "Growth",
           "name": "Ｚｅｎｋｅｎ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 12,
           "stage": "PREMOVE",
           "symbol": "7371"
         },
         {
-          "close_return": null,
+          "close_return": -0.017543859649122806,
           "execution_status": "unknown",
           "forecast_close_jpy": 399.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.012531328320802004,
+          "hit": false,
           "market": "Growth",
           "name": "デコルテ・ホールディングス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 8,
           "stage": "EARLY",
           "symbol": "7372"
         },
         {
-          "close_return": null,
+          "close_return": 0.01276595744680851,
           "execution_status": "unknown",
           "forecast_close_jpy": 705.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.019858156028368795,
+          "hit": false,
           "market": "Standard",
           "name": "大田花き",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 8,
           "stage": "PREMOVE",
           "symbol": "7555"
         },
         {
-          "close_return": null,
+          "close_return": 0.002857142857142857,
           "execution_status": "unknown",
           "forecast_close_jpy": 1050.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.009523809523809525,
+          "hit": false,
           "market": "Standard",
           "name": "田中商事",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 19,
           "stage": "EARLY",
           "symbol": "7619"
         },
         {
-          "close_return": null,
+          "close_return": 0.010416666666666666,
           "execution_status": "unknown",
           "forecast_close_jpy": 192.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.015625,
+          "hit": false,
           "market": "Standard",
           "name": "トルク",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 19,
           "stage": "PREMOVE",
           "symbol": "8077"
         },
         {
-          "close_return": null,
+          "close_return": -0.009523809523809525,
           "execution_status": "unknown",
           "forecast_close_jpy": 525.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": -0.0019047619047619048,
+          "hit": false,
           "market": "Standard",
           "name": "光世証券",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 14,
           "stage": "PREMOVE",
           "symbol": "8617"
         },
         {
-          "close_return": null,
+          "close_return": 0.011711711711711712,
           "execution_status": "unknown",
           "forecast_close_jpy": 1110.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.015315315315315315,
+          "hit": false,
           "market": "Standard",
           "name": "ＨＳホールディングス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 3,
           "stage": "PREMOVE",
           "symbol": "8699"
         },
         {
-          "close_return": null,
+          "close_return": 0.0,
           "execution_status": "unknown",
           "forecast_close_jpy": 24.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.041666666666666664,
+          "hit": false,
           "market": "Standard",
           "name": "ＲＩＳＥ",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 10,
           "stage": "PREMOVE",
           "symbol": "8836"
         },
         {
-          "close_return": null,
+          "close_return": -0.013474494706448507,
           "execution_status": "unknown",
           "forecast_close_jpy": 1039.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.0019249278152069298,
+          "hit": false,
           "market": "Standard",
           "name": "ハウスフリーダム",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "1000_to_1200",
           "rank": 7,
           "stage": "PREMOVE",
           "symbol": "8996"
         },
         {
-          "close_return": null,
+          "close_return": 0.0,
           "execution_status": "unknown",
           "forecast_close_jpy": 871.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.006888633754305396,
+          "hit": false,
           "market": "Standard",
           "name": "旭情報サービス",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 16,
           "stage": "PREMOVE",
           "symbol": "9799"
         },
         {
-          "close_return": null,
+          "close_return": -0.003883495145631068,
           "execution_status": "unknown",
           "forecast_close_jpy": 515.0,
-          "high_return": null,
-          "hit": null,
+          "high_return": 0.009708737864077669,
+          "hit": false,
           "market": "Standard",
           "name": "ジュンテンドー",
-          "outcome_status": "pending",
+          "outcome_status": "ok",
           "price_band": "below_1000",
           "rank": 10,
           "stage": "EARLY",
@@ -11845,11 +12355,18 @@
       ],
       "completed_at": "2026-12-25T20:24:41+09:00",
       "data_grade": "reconstructed",
-      "evaluated_at": null,
-      "evaluated_through": null,
+      "evaluated_at": "2026-12-28T20:24:18+09:00",
+      "evaluated_through": "2026-12-28",
       "history_only": false,
       "horizons": {
-        "elapsed": 0,
+        "arrivals": {
+          "4387": {
+            "day": 1,
+            "max_drop": 0.08264462809917356,
+            "min_drop": 0.0
+          }
+        },
+        "elapsed": 1,
         "paths": {
           "143A": [],
           "1826": [],
@@ -11948,16 +12465,1418 @@
         "A": {
           "all": {
             "candidates": 163,
-            "evaluated": 0,
-            "extra_hits": 0,
-            "hit_rate": null,
-            "hits": 0,
+            "evaluated": 163,
+            "extra_hits": 2,
+            "hit_rate": 0.012269938650306749,
+            "hits": 2,
             "overlap": 6,
-            "unknown": 163
+            "unknown": 0
           },
           "rows": [
             {
               "baseline_selected": true,
+              "high_return": 0.001567398119122257,
+              "hit": false,
+              "name": "フレアス",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "7062"
+            },
+            {
+              "baseline_selected": true,
+              "high_return": 0.05352112676056338,
+              "hit": false,
+              "name": "Ｚｅｎｋｅｎ",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "7371"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.007352941176470588,
+              "hit": false,
+              "name": "オールアバウト",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "2454"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.005376344086021506,
+              "hit": false,
+              "name": "東天紅",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "8181"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.025974025974025976,
+              "hit": false,
+              "name": "ＬＯＩＶＥ",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "352A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.002336448598130841,
+              "hit": false,
+              "name": "東京一番フーズ",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "3067"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.004166666666666667,
+              "hit": false,
+              "name": "プレミアアンチエイジング",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "4934"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0032414910858995136,
+              "hit": false,
+              "name": "トーセ",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "4728"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0051813471502590676,
+              "hit": false,
+              "name": "ホープ",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "6195"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.004032258064516129,
+              "hit": false,
+              "name": "田谷",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "4679"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 2,
+            "unknown": 0
+          }
+        },
+        "B": {
+          "all": {
+            "candidates": 266,
+            "evaluated": 266,
+            "extra_hits": 14,
+            "hit_rate": 0.05263157894736842,
+            "hits": 14,
+            "overlap": 0,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.15867768595041323,
+              "hit": true,
+              "name": "ＺＵＵ",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "4387"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.08189655172413793,
+              "hit": false,
+              "name": "ＨＯＵＳＥＩ",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "5035"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.017915309446254073,
+              "hit": false,
+              "name": "学びエイド",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "184A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.06179775280898876,
+              "hit": false,
+              "name": "白鳩",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "3192"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "Ｗｅｌｂｙ",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "4438"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.03055229142185664,
+              "hit": false,
+              "name": "イシン",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "143A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "ＪＮグループ",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "6634"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.061452513966480445,
+              "hit": false,
+              "name": "ＥｄｕＬａｂ",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "4427"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.02631578947368421,
+              "hit": false,
+              "name": "ＮＥ",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "441A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0072992700729927005,
+              "hit": false,
+              "name": "モビルス",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "4370"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 1,
+            "hit_rate": 0.1,
+            "hits": 1,
+            "overlap": 0,
+            "unknown": 0
+          }
+        },
+        "B2": {
+          "all": {
+            "candidates": 266,
+            "evaluated": 266,
+            "extra_hits": 14,
+            "hit_rate": 0.05263157894736842,
+            "hits": 14,
+            "overlap": 0,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.15867768595041323,
+              "hit": true,
+              "last_surge_age": 0,
+              "name": "ＺＵＵ",
+              "outcome_status": "ok",
+              "peak_day_return": 0.07947019867549669,
+              "rank": 1,
+              "rank_b": 1,
+              "symbol": "4387"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.08189655172413793,
+              "hit": false,
+              "last_surge_age": 0,
+              "name": "ＨＯＵＳＥＩ",
+              "outcome_status": "ok",
+              "peak_day_return": 0.27230046948356806,
+              "rank": 2,
+              "rank_b": 2,
+              "symbol": "5035"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.017915309446254073,
+              "hit": false,
+              "last_surge_age": 0,
+              "name": "学びエイド",
+              "outcome_status": "ok",
+              "peak_day_return": 0.06870229007633588,
+              "rank": 3,
+              "rank_b": 3,
+              "symbol": "184A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.061452513966480445,
+              "hit": false,
+              "last_surge_age": 0,
+              "name": "ＥｄｕＬａｂ",
+              "outcome_status": "ok",
+              "peak_day_return": 0.13966480446927373,
+              "rank": 4,
+              "rank_b": 8,
+              "symbol": "4427"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.039269406392694065,
+              "hit": false,
+              "last_surge_age": 0,
+              "name": "ブルーイノベーション",
+              "outcome_status": "ok",
+              "peak_day_return": 0.12973484848484848,
+              "rank": 5,
+              "rank_b": 12,
+              "symbol": "5597"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": -0.017543859649122806,
+              "hit": false,
+              "last_surge_age": 0,
+              "name": "デ・ウエスタン・セラピテクス研究所",
+              "outcome_status": "ok",
+              "peak_day_return": 0.3409090909090909,
+              "rank": 6,
+              "rank_b": 48,
+              "symbol": "4576"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.03055229142185664,
+              "hit": false,
+              "last_surge_age": 1,
+              "name": "イシン",
+              "outcome_status": "ok",
+              "peak_day_return": 0.052845528455284556,
+              "rank": 7,
+              "rank_b": 6,
+              "symbol": "143A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": -0.0051813471502590676,
+              "hit": false,
+              "last_surge_age": 1,
+              "name": "トランスジェニックグループ",
+              "outcome_status": "ok",
+              "peak_day_return": 0.13333333333333333,
+              "rank": 8,
+              "rank_b": 22,
+              "symbol": "2342"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.005917159763313609,
+              "hit": false,
+              "last_surge_age": 1,
+              "name": "ツクルバ",
+              "outcome_status": "ok",
+              "peak_day_return": 0.09032258064516129,
+              "rank": 9,
+              "rank_b": 26,
+              "symbol": "2978"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": -0.06040268456375839,
+              "hit": false,
+              "last_surge_age": 1,
+              "name": "トーシンホールディングス",
+              "outcome_status": "ok",
+              "peak_day_return": 0.358974358974359,
+              "rank": 10,
+              "rank_b": 32,
+              "symbol": "9444"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 1,
+            "hit_rate": 0.1,
+            "hits": 1,
+            "overlap": 0,
+            "unknown": 0
+          }
+        },
+        "C": {
+          "all": {
+            "candidates": 50,
+            "evaluated": 50,
+            "extra_hits": 1,
+            "hit_rate": 0.02,
+            "hits": 1,
+            "overlap": 1,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.0072992700729927005,
+              "hit": false,
+              "name": "モビルス",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "4370"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "バリュークリエーション",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "9238"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "Ｗｅｌｂｙ",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "4438"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.02685765443151298,
+              "hit": false,
+              "name": "アールプランナー",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "2983"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.02600216684723727,
+              "hit": false,
+              "name": "ダイニチ工業",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "5951"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "アストマックス",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "7162"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.01820250284414107,
+              "hit": false,
+              "name": "ネイス",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "589A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.010362694300518135,
+              "hit": false,
+              "name": "スタジオアタオ",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "3550"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.020134228187919462,
+              "hit": false,
+              "name": "ＨＥＲＯＺ",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "4382"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.011890606420927468,
+              "hit": false,
+              "name": "アルファポリス",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "9467"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          }
+        },
+        "D": {
+          "all": {
+            "candidates": 5,
+            "evaluated": 5,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "Ｗｅｌｂｙ",
+              "outcome_status": "ok",
+              "rank": 1,
+              "rank_b": 5,
+              "rank_c": 3,
+              "symbol": "4438"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0072992700729927005,
+              "hit": false,
+              "name": "モビルス",
+              "outcome_status": "ok",
+              "rank": 2,
+              "rank_b": 10,
+              "rank_c": 1,
+              "symbol": "4370"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.02631578947368421,
+              "hit": false,
+              "name": "ＮＥ",
+              "outcome_status": "ok",
+              "rank": 3,
+              "rank_b": 9,
+              "rank_c": 12,
+              "symbol": "441A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0,
+              "hit": false,
+              "name": "バリュークリエーション",
+              "outcome_status": "ok",
+              "rank": 4,
+              "rank_b": 29,
+              "rank_c": 2,
+              "symbol": "9238"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.02127659574468085,
+              "hit": false,
+              "name": "ソーシャルワイヤー",
+              "outcome_status": "ok",
+              "rank": 5,
+              "rank_b": 37,
+              "rank_c": 11,
+              "symbol": "3929"
+            }
+          ],
+          "top": {
+            "candidates": 5,
+            "evaluated": 5,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          }
+        },
+        "E": {
+          "all": {
+            "candidates": 29,
+            "evaluated": 29,
+            "extra_hits": 1,
+            "hit_rate": 0.034482758620689655,
+            "hits": 1,
+            "overlap": 1,
+            "unknown": 0
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
+              "high_return": 0.004158004158004158,
+              "hit": false,
+              "name": "ダイサン",
+              "outcome_status": "ok",
+              "rank": 1,
+              "symbol": "4750"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.004728132387706856,
+              "hit": false,
+              "name": "アトミクス",
+              "outcome_status": "ok",
+              "rank": 2,
+              "symbol": "4625"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.006557377049180328,
+              "hit": false,
+              "name": "ＩＫホールディングス",
+              "outcome_status": "ok",
+              "rank": 3,
+              "symbol": "2722"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.004500450045004501,
+              "hit": false,
+              "name": "みのや",
+              "outcome_status": "ok",
+              "rank": 4,
+              "symbol": "386A"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.008928571428571428,
+              "hit": false,
+              "name": "ホクシン",
+              "outcome_status": "ok",
+              "rank": 5,
+              "symbol": "7897"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.0030441400304414,
+              "hit": false,
+              "name": "ケアサービス",
+              "outcome_status": "ok",
+              "rank": 6,
+              "symbol": "2425"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.02,
+              "hit": false,
+              "name": "日本エンタープライズ",
+              "outcome_status": "ok",
+              "rank": 7,
+              "symbol": "4829"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.012443438914027148,
+              "hit": false,
+              "name": "北恵",
+              "outcome_status": "ok",
+              "rank": 8,
+              "symbol": "9872"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.015424164524421594,
+              "hit": false,
+              "name": "ベルテクスコーポレーション",
+              "outcome_status": "ok",
+              "rank": 9,
+              "symbol": "5290"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": 0.029411764705882353,
+              "hit": false,
+              "name": "モイ",
+              "outcome_status": "ok",
+              "rank": 10,
+              "symbol": "5031"
+            }
+          ],
+          "top": {
+            "candidates": 10,
+            "evaluated": 10,
+            "extra_hits": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "overlap": 0,
+            "unknown": 0
+          }
+        }
+      },
+      "prediction_eligible": false,
+      "price_band_stats": {
+        "1000_to_1200": {
+          "candidates": 10,
+          "evaluated": 10,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "misses": 10,
+          "misses_close_unknown": 0,
+          "negative_misses": 5,
+          "unknown": 0,
+          "worst_miss_close_return": -0.02358490566037736
+        },
+        "above_1200": {
+          "candidates": 0,
+          "evaluated": 0,
+          "hit_rate": null,
+          "hits": 0,
+          "misses": 0,
+          "misses_close_unknown": 0,
+          "negative_misses": 0,
+          "unknown": 0,
+          "worst_miss_close_return": null
+        },
+        "below_1000": {
+          "candidates": 30,
+          "evaluated": 30,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "misses": 30,
+          "misses_close_unknown": 0,
+          "negative_misses": 12,
+          "unknown": 0,
+          "worst_miss_close_return": -0.029379760609358
+        },
+        "unknown": {
+          "candidates": 0,
+          "evaluated": 0,
+          "hit_rate": null,
+          "hits": 0,
+          "misses": 0,
+          "misses_close_unknown": 0,
+          "negative_misses": 0,
+          "unknown": 0,
+          "worst_miss_close_return": null
+        }
+      },
+      "result_saved": true,
+      "session": "2026-12-25",
+      "stats": {
+        "candidates": 40,
+        "evaluated": 40,
+        "hit_rate": 0.0,
+        "hits": 0,
+        "misses": 40,
+        "misses_close_unknown": 0,
+        "negative_misses": 17,
+        "unknown": 0,
+        "worst_miss_close_return": -0.029379760609358
+      },
+      "strategy_id": "price_baseline_sg600",
+      "strategy_version": "2.1.0-sg600-p1200",
+      "threshold": 0.1
+    },
+    {
+      "as_of": "2026-12-28T20:24:08+09:00",
+      "batch_status": "SUCCEEDED",
+      "candidates": [
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 699.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "第一屋製パン",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 13,
+          "stage": "EARLY",
+          "symbol": "2215"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 508.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "きょくとう",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 8,
+          "stage": "PREMOVE",
+          "symbol": "2300"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 287.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ＡＳＪ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 2,
+          "stage": "PREMOVE",
+          "symbol": "2351"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 601.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "フェスタリアホールディングス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 19,
+          "stage": "PREMOVE",
+          "symbol": "2736"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 733.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ケイティケイ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 1,
+          "stage": "PREMOVE",
+          "symbol": "3035"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 432.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ハイパー",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 15,
+          "stage": "EARLY",
+          "symbol": "3054"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1047.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "きちりホールディングス",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 12,
+          "stage": "EARLY",
+          "symbol": "3082"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 584.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ホットマン",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 14,
+          "stage": "EARLY",
+          "symbol": "3190"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 122.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ダイトウボウ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 5,
+          "stage": "PREMOVE",
+          "symbol": "3202"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 312.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "セントラル総合開発",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 4,
+          "stage": "PREMOVE",
+          "symbol": "3238"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 575.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ウィル",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 7,
+          "stage": "PREMOVE",
+          "symbol": "3241"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 546.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "アーバネットコーポレーション",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 6,
+          "stage": "EARLY",
+          "symbol": "3242"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 736.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "アズマハウス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 9,
+          "stage": "PREMOVE",
+          "symbol": "3293"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 471.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "フジタコーポレーション",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 18,
+          "stage": "EARLY",
+          "symbol": "3370"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 447.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ネットイヤーグループ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 2,
+          "stage": "EARLY",
+          "symbol": "3622"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 190.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ボルテージ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 12,
+          "stage": "PREMOVE",
+          "symbol": "3639"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1117.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ＡＧＳ",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 17,
+          "stage": "EARLY",
+          "symbol": "3648"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 967.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Growth",
+          "name": "ビートレンド",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 20,
+          "stage": "PREMOVE",
+          "symbol": "4020"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 770.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ダイキアクシス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 10,
+          "stage": "PREMOVE",
+          "symbol": "4245"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 752.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Growth",
+          "name": "ウィルズ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 7,
+          "stage": "EARLY",
+          "symbol": "4482"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 337.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "スカラ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 19,
+          "stage": "EARLY",
+          "symbol": "4845"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1056.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ロココ",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 9,
+          "stage": "EARLY",
+          "symbol": "5868"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 156.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "アマテイ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 14,
+          "stage": "PREMOVE",
+          "symbol": "5952"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 276.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ＺＥＴＡ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 15,
+          "stage": "PREMOVE",
+          "symbol": "6031"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 823.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "カワタ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 4,
+          "stage": "EARLY",
+          "symbol": "6292"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 316.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "不二精機",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 10,
+          "stage": "EARLY",
+          "symbol": "6400"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1138.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "フルテック",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 3,
+          "stage": "EARLY",
+          "symbol": "6546"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 617.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "アルチザネットワークス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 1,
+          "stage": "EARLY",
+          "symbol": "6778"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 588.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ピアラ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 8,
+          "stage": "EARLY",
+          "symbol": "7044"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1189.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "コーユーレンティア",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 11,
+          "stage": "PREMOVE",
+          "symbol": "7081"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 161.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ジャパンクラフトホールディングス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 18,
+          "stage": "PREMOVE",
+          "symbol": "7135"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 632.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "栄電子",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 5,
+          "stage": "EARLY",
+          "symbol": "7567"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 451.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "グローバルダイニング",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 6,
+          "stage": "PREMOVE",
+          "symbol": "7625"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 545.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "シンシア",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 16,
+          "stage": "PREMOVE",
+          "symbol": "7782"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 702.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "アイフィスジャパン",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 13,
+          "stage": "PREMOVE",
+          "symbol": "7833"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 144.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ラオックスホールディングス",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 11,
+          "stage": "EARLY",
+          "symbol": "8202"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 1025.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "ハウスフリーダム",
+          "outcome_status": "pending",
+          "price_band": "1000_to_1200",
+          "rank": 17,
+          "stage": "PREMOVE",
+          "symbol": "8996"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 383.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Growth",
+          "name": "ライズ・コンサルティング・グループ",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 20,
+          "stage": "EARLY",
+          "symbol": "9168"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 812.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "アソインターナショナル",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 16,
+          "stage": "EARLY",
+          "symbol": "9340"
+        },
+        {
+          "close_return": null,
+          "execution_status": "unknown",
+          "forecast_close_jpy": 498.0,
+          "high_return": null,
+          "hit": null,
+          "market": "Standard",
+          "name": "大運",
+          "outcome_status": "pending",
+          "price_band": "below_1000",
+          "rank": 3,
+          "stage": "PREMOVE",
+          "symbol": "9363"
+        }
+      ],
+      "completed_at": "2026-12-28T20:24:10+09:00",
+      "data_grade": "reconstructed",
+      "evaluated_at": null,
+      "evaluated_through": null,
+      "history_only": false,
+      "horizons": {
+        "arrivals": {},
+        "elapsed": 0,
+        "paths": {
+          "143A": [],
+          "184A": [],
+          "2215": [],
+          "2300": [],
+          "2351": [],
+          "2425": [],
+          "2436": [],
+          "2454": [],
+          "2736": [],
+          "2983": [],
+          "3035": [],
+          "3054": [],
+          "3058": [],
+          "3067": [],
+          "3082": [],
+          "3190": [],
+          "3192": [],
+          "3202": [],
+          "3238": [],
+          "3241": [],
+          "3242": [],
+          "3293": [],
+          "3370": [],
+          "3550": [],
+          "3622": [],
+          "3639": [],
+          "3648": [],
+          "3671": [],
+          "3816": [],
+          "3929": [],
+          "4020": [],
+          "4245": [],
+          "4370": [],
+          "441A": [],
+          "4427": [],
+          "4438": [],
+          "4482": [],
+          "4576": [],
+          "4591": [],
+          "4678": [],
+          "4845": [],
+          "5026": [],
+          "5035": [],
+          "5132": [],
+          "5597": [],
+          "559A": [],
+          "5868": [],
+          "589A": [],
+          "5951": [],
+          "5952": [],
+          "5994": [],
+          "6029": [],
+          "6031": [],
+          "6292": [],
+          "6400": [],
+          "6546": [],
+          "6778": [],
+          "7044": [],
+          "7062": [],
+          "7081": [],
+          "7093": [],
+          "7135": [],
+          "7162": [],
+          "7555": [],
+          "7567": [],
+          "7625": [],
+          "7782": [],
+          "7833": [],
+          "7885": [],
+          "7897": [],
+          "7918": [],
+          "7992": [],
+          "7997": [],
+          "8181": [],
+          "8202": [],
+          "8562": [],
+          "8996": [],
+          "9168": [],
+          "9215": [],
+          "9238": [],
+          "9340": [],
+          "9363": [],
+          "9444": [],
+          "9467": []
+        },
+        "sessions": [
+          "2026-12-29",
+          "2026-12-30",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ]
+      },
+      "missing_target_count": 0,
+      "next_session": "2026-12-29",
+      "pattern_watch": {
+        "A": {
+          "all": {
+            "candidates": 191,
+            "evaluated": 0,
+            "extra_hits": 0,
+            "hit_rate": null,
+            "hits": 0,
+            "overlap": 8,
+            "unknown": 191
+          },
+          "rows": [
+            {
+              "baseline_selected": false,
               "high_return": null,
               "hit": null,
               "name": "フレアス",
@@ -11966,22 +13885,40 @@
               "symbol": "7062"
             },
             {
-              "baseline_selected": true,
+              "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "Ｚｅｎｋｅｎ",
+              "name": "ＣａＳｙ",
               "outcome_status": "pending",
               "rank": 2,
-              "symbol": "7371"
+              "symbol": "9215"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "オールアバウト",
+              "name": "大田花き",
               "outcome_status": "pending",
               "rank": 3,
-              "symbol": "2454"
+              "symbol": "7555"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ソフトマックス",
+              "outcome_status": "pending",
+              "rank": 4,
+              "symbol": "3671"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "ファインシンター",
+              "outcome_status": "pending",
+              "rank": 5,
+              "symbol": "5994"
             },
             {
               "baseline_selected": false,
@@ -11989,17 +13926,26 @@
               "hit": null,
               "name": "東天紅",
               "outcome_status": "pending",
-              "rank": 4,
+              "rank": 6,
               "symbol": "8181"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＬＯＩＶＥ",
+              "name": "オールアバウト",
               "outcome_status": "pending",
-              "rank": 5,
-              "symbol": "352A"
+              "rank": 7,
+              "symbol": "2454"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "アトラグループ",
+              "outcome_status": "pending",
+              "rank": 8,
+              "symbol": "6029"
             },
             {
               "baseline_selected": false,
@@ -12007,44 +13953,17 @@
               "hit": null,
               "name": "東京一番フーズ",
               "outcome_status": "pending",
-              "rank": 6,
+              "rank": 9,
               "symbol": "3067"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "プレミアアンチエイジング",
-              "outcome_status": "pending",
-              "rank": 7,
-              "symbol": "4934"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "トーセ",
-              "outcome_status": "pending",
-              "rank": 8,
-              "symbol": "4728"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "ホープ",
-              "outcome_status": "pending",
-              "rank": 9,
-              "symbol": "6195"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "name": "田谷",
+              "name": "アディッシュ",
               "outcome_status": "pending",
               "rank": 10,
-              "symbol": "4679"
+              "symbol": "7093"
             }
           ],
           "top": {
@@ -12053,47 +13972,38 @@
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
-            "overlap": 2,
+            "overlap": 0,
             "unknown": 10
           }
         },
         "B": {
           "all": {
-            "candidates": 266,
+            "candidates": 204,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
             "overlap": 0,
-            "unknown": 266
+            "unknown": 204
           },
           "rows": [
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＺＵＵ",
-              "outcome_status": "pending",
-              "rank": 1,
-              "symbol": "4387"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
               "name": "ＨＯＵＳＥＩ",
               "outcome_status": "pending",
-              "rank": 2,
+              "rank": 1,
               "symbol": "5035"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "学びエイド",
+              "name": "セーラー万年筆",
               "outcome_status": "pending",
-              "rank": 3,
-              "symbol": "184A"
+              "rank": 2,
+              "symbol": "7992"
             },
             {
               "baseline_selected": false,
@@ -12101,8 +14011,17 @@
               "hit": null,
               "name": "白鳩",
               "outcome_status": "pending",
-              "rank": 4,
+              "rank": 3,
               "symbol": "3192"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "学びエイド",
+              "outcome_status": "pending",
+              "rank": 4,
+              "symbol": "184A"
             },
             {
               "baseline_selected": false,
@@ -12117,19 +14036,19 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "イシン",
+              "name": "ＮＥ",
               "outcome_status": "pending",
               "rank": 6,
-              "symbol": "143A"
+              "symbol": "441A"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＪＮグループ",
+              "name": "イシン",
               "outcome_status": "pending",
               "rank": 7,
-              "symbol": "6634"
+              "symbol": "143A"
             },
             {
               "baseline_selected": false,
@@ -12144,10 +14063,10 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＮＥ",
+              "name": "ブルーイノベーション",
               "outcome_status": "pending",
               "rank": 9,
-              "symbol": "441A"
+              "symbol": "5597"
             },
             {
               "baseline_selected": false,
@@ -12171,27 +14090,15 @@
         },
         "B2": {
           "all": {
-            "candidates": 266,
+            "candidates": 204,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
             "overlap": 0,
-            "unknown": 266
+            "unknown": 204
           },
           "rows": [
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "last_surge_age": 0,
-              "name": "ＺＵＵ",
-              "outcome_status": "pending",
-              "peak_day_return": 0.07947019867549669,
-              "rank": 1,
-              "rank_b": 1,
-              "symbol": "4387"
-            },
             {
               "baseline_selected": false,
               "high_return": null,
@@ -12200,9 +14107,21 @@
               "name": "ＨＯＵＳＥＩ",
               "outcome_status": "pending",
               "peak_day_return": 0.27230046948356806,
+              "rank": 1,
+              "rank_b": 1,
+              "symbol": "5035"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "last_surge_age": 0,
+              "name": "セーラー万年筆",
+              "outcome_status": "pending",
+              "peak_day_return": 0.08,
               "rank": 2,
               "rank_b": 2,
-              "symbol": "5035"
+              "symbol": "7992"
             },
             {
               "baseline_selected": false,
@@ -12213,7 +14132,7 @@
               "outcome_status": "pending",
               "peak_day_return": 0.06870229007633588,
               "rank": 3,
-              "rank_b": 3,
+              "rank_b": 4,
               "symbol": "184A"
             },
             {
@@ -12237,7 +14156,7 @@
               "outcome_status": "pending",
               "peak_day_return": 0.12973484848484848,
               "rank": 5,
-              "rank_b": 12,
+              "rank_b": 9,
               "symbol": "5597"
             },
             {
@@ -12245,60 +14164,60 @@
               "high_return": null,
               "hit": null,
               "last_surge_age": 0,
-              "name": "デ・ウエスタン・セラピテクス研究所",
+              "name": "リボミック",
               "outcome_status": "pending",
-              "peak_day_return": 0.3409090909090909,
+              "peak_day_return": 0.08333333333333333,
               "rank": 6,
-              "rank_b": 48,
-              "symbol": "4576"
+              "rank_b": 11,
+              "symbol": "4591"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "last_surge_age": 1,
-              "name": "イシン",
-              "outcome_status": "pending",
-              "peak_day_return": 0.052845528455284556,
-              "rank": 7,
-              "rank_b": 6,
-              "symbol": "143A"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "last_surge_age": 1,
-              "name": "トランスジェニックグループ",
-              "outcome_status": "pending",
-              "peak_day_return": 0.13333333333333333,
-              "rank": 8,
-              "rank_b": 22,
-              "symbol": "2342"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "last_surge_age": 1,
-              "name": "ツクルバ",
-              "outcome_status": "pending",
-              "peak_day_return": 0.09032258064516129,
-              "rank": 9,
-              "rank_b": 26,
-              "symbol": "2978"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
-              "last_surge_age": 1,
+              "last_surge_age": 0,
               "name": "トーシンホールディングス",
               "outcome_status": "pending",
               "peak_day_return": 0.358974358974359,
-              "rank": 10,
-              "rank_b": 32,
+              "rank": 7,
+              "rank_b": 28,
               "symbol": "9444"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "last_surge_age": 0,
+              "name": "トリプルアイズ",
+              "outcome_status": "pending",
+              "peak_day_return": 0.23214285714285715,
+              "rank": 8,
+              "rank_b": 30,
+              "symbol": "5026"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "last_surge_age": 1,
+              "name": "タカノ",
+              "outcome_status": "pending",
+              "peak_day_return": 0.16251354279523295,
+              "rank": 9,
+              "rank_b": 46,
+              "symbol": "7885"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "last_surge_age": 1,
+              "name": "デ・ウエスタン・セラピテクス研究所",
+              "outcome_status": "pending",
+              "peak_day_return": 0.3409090909090909,
+              "rank": 10,
+              "rank_b": 54,
+              "symbol": "4576"
             }
           ],
           "top": {
@@ -12313,23 +14232,23 @@
         },
         "C": {
           "all": {
-            "candidates": 50,
+            "candidates": 37,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
-            "overlap": 1,
-            "unknown": 50
+            "overlap": 0,
+            "unknown": 37
           },
           "rows": [
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "モビルス",
+              "name": "スタジオアタオ",
               "outcome_status": "pending",
               "rank": 1,
-              "symbol": "4370"
+              "symbol": "3550"
             },
             {
               "baseline_selected": false,
@@ -12344,28 +14263,28 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "Ｗｅｌｂｙ",
-              "outcome_status": "pending",
-              "rank": 3,
-              "symbol": "4438"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
               "name": "アールプランナー",
               "outcome_status": "pending",
-              "rank": 4,
+              "rank": 3,
               "symbol": "2983"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ダイニチ工業",
+              "name": "モビルス",
+              "outcome_status": "pending",
+              "rank": 4,
+              "symbol": "4370"
+            },
+            {
+              "baseline_selected": false,
+              "high_return": null,
+              "hit": null,
+              "name": "三洋堂ホールディングス",
               "outcome_status": "pending",
               "rank": 5,
-              "symbol": "5951"
+              "symbol": "3058"
             },
             {
               "baseline_selected": false,
@@ -12389,28 +14308,28 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "スタジオアタオ",
+              "name": "ダイニチ工業",
               "outcome_status": "pending",
               "rank": 8,
-              "symbol": "3550"
+              "symbol": "5951"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＨＥＲＯＺ",
+              "name": "ｐｌｕｓｚｅｒｏ",
               "outcome_status": "pending",
               "rank": 9,
-              "symbol": "4382"
+              "symbol": "5132"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "アルファポリス",
+              "name": "大和コンピューター",
               "outcome_status": "pending",
               "rank": 10,
-              "symbol": "9467"
+              "symbol": "3816"
             }
           ],
           "top": {
@@ -12425,35 +14344,24 @@
         },
         "D": {
           "all": {
-            "candidates": 5,
+            "candidates": 4,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
             "overlap": 0,
-            "unknown": 5
+            "unknown": 4
           },
           "rows": [
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "Ｗｅｌｂｙ",
-              "outcome_status": "pending",
-              "rank": 1,
-              "rank_b": 5,
-              "rank_c": 3,
-              "symbol": "4438"
-            },
-            {
-              "baseline_selected": false,
-              "high_return": null,
-              "hit": null,
               "name": "モビルス",
               "outcome_status": "pending",
-              "rank": 2,
+              "rank": 1,
               "rank_b": 10,
-              "rank_c": 1,
+              "rank_c": 4,
               "symbol": "4370"
             },
             {
@@ -12462,9 +14370,9 @@
               "hit": null,
               "name": "ＮＥ",
               "outcome_status": "pending",
-              "rank": 3,
-              "rank_b": 9,
-              "rank_c": 12,
+              "rank": 2,
+              "rank_b": 6,
+              "rank_c": 14,
               "symbol": "441A"
             },
             {
@@ -12473,8 +14381,8 @@
               "hit": null,
               "name": "バリュークリエーション",
               "outcome_status": "pending",
-              "rank": 4,
-              "rank_b": 29,
+              "rank": 3,
+              "rank_b": 24,
               "rank_c": 2,
               "symbol": "9238"
             },
@@ -12484,68 +14392,68 @@
               "hit": null,
               "name": "ソーシャルワイヤー",
               "outcome_status": "pending",
-              "rank": 5,
+              "rank": 4,
               "rank_b": 37,
-              "rank_c": 11,
+              "rank_c": 15,
               "symbol": "3929"
             }
           ],
           "top": {
-            "candidates": 5,
+            "candidates": 4,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
             "overlap": 0,
-            "unknown": 5
+            "unknown": 4
           }
         },
         "E": {
           "all": {
-            "candidates": 29,
+            "candidates": 19,
             "evaluated": 0,
             "extra_hits": 0,
             "hit_rate": null,
             "hits": 0,
-            "overlap": 1,
-            "unknown": 29
+            "overlap": 0,
+            "unknown": 19
           },
           "rows": [
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ダイサン",
+              "name": "秀英予備校",
               "outcome_status": "pending",
               "rank": 1,
-              "symbol": "4750"
+              "symbol": "4678"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "アトミクス",
+              "name": "ヴィア・ホールディングス",
               "outcome_status": "pending",
               "rank": 2,
-              "symbol": "4625"
+              "symbol": "7918"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ＩＫホールディングス",
+              "name": "三洋堂ホールディングス",
               "outcome_status": "pending",
               "rank": 3,
-              "symbol": "2722"
+              "symbol": "3058"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "みのや",
+              "name": "ケアサービス",
               "outcome_status": "pending",
               "rank": 4,
-              "symbol": "386A"
+              "symbol": "2425"
             },
             {
               "baseline_selected": false,
@@ -12560,46 +14468,46 @@
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ケアサービス",
+              "name": "福島銀行",
               "outcome_status": "pending",
               "rank": 6,
-              "symbol": "2425"
+              "symbol": "8562"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "日本エンタープライズ",
+              "name": "共同ピーアール",
               "outcome_status": "pending",
               "rank": 7,
-              "symbol": "4829"
+              "symbol": "2436"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "北恵",
+              "name": "くろがね工作所",
               "outcome_status": "pending",
               "rank": 8,
-              "symbol": "9872"
+              "symbol": "7997"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "ベルテクスコーポレーション",
+              "name": "アルファポリス",
               "outcome_status": "pending",
               "rank": 9,
-              "symbol": "5290"
+              "symbol": "9467"
             },
             {
               "baseline_selected": false,
               "high_return": null,
               "hit": null,
-              "name": "モイ",
+              "name": "梅乃宿酒造",
               "outcome_status": "pending",
               "rank": 10,
-              "symbol": "5031"
+              "symbol": "559A"
             }
           ],
           "top": {
@@ -12616,14 +14524,14 @@
       "prediction_eligible": false,
       "price_band_stats": {
         "1000_to_1200": {
-          "candidates": 10,
+          "candidates": 6,
           "evaluated": 0,
           "hit_rate": null,
           "hits": 0,
           "misses": 0,
           "misses_close_unknown": 0,
           "negative_misses": 0,
-          "unknown": 10,
+          "unknown": 6,
           "worst_miss_close_return": null
         },
         "above_1200": {
@@ -12638,14 +14546,14 @@
           "worst_miss_close_return": null
         },
         "below_1000": {
-          "candidates": 30,
+          "candidates": 34,
           "evaluated": 0,
           "hit_rate": null,
           "hits": 0,
           "misses": 0,
           "misses_close_unknown": 0,
           "negative_misses": 0,
-          "unknown": 30,
+          "unknown": 34,
           "worst_miss_close_return": null
         },
         "unknown": {
@@ -12661,7 +14569,7 @@
         }
       },
       "result_saved": false,
-      "session": "2026-12-25",
+      "session": "2026-12-28",
       "stats": {
         "candidates": 40,
         "evaluated": 0,
@@ -12678,8 +14586,8 @@
       "threshold": 0.1
     }
   ],
-  "export_version": "dashboard-v7",
+  "export_version": "dashboard-v8",
   "schema_version": 1,
   "scope": "price_baseline",
-  "updated_at": "2026-12-25T20:24:49+09:00"
+  "updated_at": "2026-12-28T20:24:18+09:00"
 }
